@@ -8,6 +8,7 @@ Historical WaveGrid project files and their local plugins:
 - [Grace Cathedral](2026-08-grace-cathedral/)
 - [Palace of Fine Arts](2026-11-palace-of-fine-arts/)
 - [December Civic Center](2026-12-civic-center/)
+- [Phoenix](2026-12-phoenix/)
 - [Sutro Baths](2026-12-sutro-baths/)
 
 Open a `.wavegrid` file in WaveGrid or with `wavegrid projects open <file.wavegrid>`.
