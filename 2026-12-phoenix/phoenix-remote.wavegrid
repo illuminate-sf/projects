@@ -1,0 +1,55 @@
+{
+  "wavegrid": "project",
+  "version": 1,
+  "name": "2026-12-phoenix-remote",
+  "description": "Phoenix Christmas 4-laser installation — remote setup (on-site receiver connecting to a remote brain, driving local BEYOND).",
+  "config": {
+    "layout": {
+      "kind": "grid",
+      "rows": 1,
+      "cols": 4
+    },
+    "mode": "distributed",
+    "server": {
+      "host": "0.0.0.0",
+      "port": 3000
+    },
+    "receiver": {
+      "server": "wss://phoenix.example.com",
+      "shard": {
+        "start": 0,
+        "end": 3
+      }
+    },
+    "osc": {
+      "beyond": {
+        "host": "127.0.0.1",
+        "port": 8000,
+        "gridOrder": "row"
+      }
+    },
+    "aircraftLockout": {
+      "enabled": true,
+      "autoOff": false,
+      "autoOn": false,
+      "liveAutomation": false,
+      "site": {
+        "lat": 33.4484,
+        "lon": -112.074
+      },
+      "radiusNm": 2,
+      "warningRadiusNm": 3
+    },
+    "activeLightMap": null
+  },
+  "devices": [
+    {
+      "id": "phoenix-receiver",
+      "name": "phoenix-receiver",
+      "shard": {
+        "start": 0,
+        "end": 3
+      }
+    }
+  ]
+}
