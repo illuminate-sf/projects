@@ -1,0 +1,18 @@
+[
+  {
+    "key": 0,
+    "name": "Still"
+  },
+  {
+    "key": 0.5,
+    "name": "Slow"
+  },
+  {
+    "key": 1,
+    "name": "Medium"
+  },
+  {
+    "key": 2,
+    "name": "Fast"
+  }
+]

@@ -1,0 +1,291 @@
+{
+  "name": "karl-the-fog",
+  "context": "wavegrid-flow",
+  "title": "Karl the Fog",
+  "about": "Fog rolls in from the west and pools in the valleys between the painted hills.",
+  "nodes": [
+    {
+      "name": "terrain",
+      "type": "terrain:terraform",
+      "props": [
+        {
+          "name": "edits",
+          "value": [
+            {
+              "op": "raise",
+              "x": 0.3,
+              "z": 0.45,
+              "radius": 0.45,
+              "strength": 0.55
+            },
+            {
+              "op": "raise",
+              "x": 0.72,
+              "z": 0.55,
+              "radius": 0.4,
+              "strength": 0.5
+            },
+            {
+              "op": "lower",
+              "x": 0.5,
+              "z": 0.5,
+              "radius": 0.12,
+              "strength": 0.15
+            },
+            {
+              "op": "smooth",
+              "x": 0.5,
+              "z": 0.5,
+              "radius": 0.6,
+              "strength": 0.5
+            }
+          ]
+        }
+      ],
+      "meta": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "name": "height",
+      "type": "terrain:depth",
+      "meta": {
+        "x": 0,
+        "y": 120
+      }
+    },
+    {
+      "name": "uv",
+      "type": "in:uv",
+      "meta": {
+        "x": 0,
+        "y": 240
+      }
+    },
+    {
+      "name": "clock",
+      "type": "in:time",
+      "props": [
+        {
+          "name": "speed",
+          "value": 0.15
+        }
+      ],
+      "meta": {
+        "x": 0,
+        "y": 360
+      }
+    },
+    {
+      "name": "drift",
+      "type": "math:sub",
+      "meta": {
+        "x": 240,
+        "y": 240
+      }
+    },
+    {
+      "name": "fog",
+      "type": "math:noise",
+      "props": [
+        {
+          "name": "scale",
+          "value": 2.5
+        }
+      ],
+      "meta": {
+        "x": 480,
+        "y": 240
+      }
+    },
+    {
+      "name": "valley",
+      "type": "math:smoothstep",
+      "props": [
+        {
+          "name": "lo",
+          "value": 0.55
+        },
+        {
+          "name": "hi",
+          "value": 0.1
+        }
+      ],
+      "meta": {
+        "x": 240,
+        "y": 120
+      }
+    },
+    {
+      "name": "thick",
+      "type": "math:mul",
+      "meta": {
+        "x": 720,
+        "y": 180
+      }
+    },
+    {
+      "name": "sat",
+      "type": "math:mix",
+      "props": [
+        {
+          "name": "a",
+          "value": 80
+        },
+        {
+          "name": "b",
+          "value": 4
+        }
+      ],
+      "meta": {
+        "x": 960,
+        "y": 120
+      }
+    },
+    {
+      "name": "lit",
+      "type": "math:mix",
+      "props": [
+        {
+          "name": "a",
+          "value": 18
+        },
+        {
+          "name": "b",
+          "value": 95
+        }
+      ],
+      "meta": {
+        "x": 960,
+        "y": 240
+      }
+    },
+    {
+      "name": "out",
+      "type": "core:graphOutput",
+      "props": [
+        {
+          "name": "h",
+          "value": 215
+        }
+      ],
+      "meta": {
+        "x": 1200,
+        "y": 180
+      }
+    }
+  ],
+  "edges": [
+    {
+      "src": {
+        "node": "uv",
+        "port": "v"
+      },
+      "dst": {
+        "node": "drift",
+        "port": "a"
+      }
+    },
+    {
+      "src": {
+        "node": "clock",
+        "port": "value"
+      },
+      "dst": {
+        "node": "drift",
+        "port": "b"
+      }
+    },
+    {
+      "src": {
+        "node": "drift",
+        "port": "value"
+      },
+      "dst": {
+        "node": "fog",
+        "port": "x"
+      }
+    },
+    {
+      "src": {
+        "node": "uv",
+        "port": "u"
+      },
+      "dst": {
+        "node": "fog",
+        "port": "y"
+      }
+    },
+    {
+      "src": {
+        "node": "height",
+        "port": "value"
+      },
+      "dst": {
+        "node": "valley",
+        "port": "in"
+      }
+    },
+    {
+      "src": {
+        "node": "fog",
+        "port": "value"
+      },
+      "dst": {
+        "node": "thick",
+        "port": "a"
+      }
+    },
+    {
+      "src": {
+        "node": "valley",
+        "port": "value"
+      },
+      "dst": {
+        "node": "thick",
+        "port": "b"
+      }
+    },
+    {
+      "src": {
+        "node": "thick",
+        "port": "value"
+      },
+      "dst": {
+        "node": "sat",
+        "port": "t"
+      }
+    },
+    {
+      "src": {
+        "node": "thick",
+        "port": "value"
+      },
+      "dst": {
+        "node": "lit",
+        "port": "t"
+      }
+    },
+    {
+      "src": {
+        "node": "sat",
+        "port": "value"
+      },
+      "dst": {
+        "node": "out",
+        "port": "s"
+      }
+    },
+    {
+      "src": {
+        "node": "lit",
+        "port": "value"
+      },
+      "dst": {
+        "node": "out",
+        "port": "b"
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GracePaint</title>
+  <link rel="stylesheet" href="paint.css">
+  <script src="model.js" defer></script>
+  <script src="paint-model.js" defer></script>
+  <script src="paint-controller.js" defer></script>
+</head>
+<body>
+  <p id="error" role="alert" hidden></p>
+  <div id="controls" hidden>
+    <header><span>Use the header Speed control</span><button id="start" type="button">Start</button><button id="stop" type="button">Stop</button></header>
+    <nav aria-label="Colour source">
+      <button type="button" data-section="gradients" aria-pressed="true">Gradients</button>
+      <button type="button" data-section="rings" aria-pressed="false">Ring Colours</button>
+      <button type="button" data-section="paint" aria-pressed="false">Paint</button>
+      <button id="clear" type="button" title="Let every pane follow the gradient again" hidden>Clear paint</button>
+    </nav>
+    <section id="gradients">
+      <h2 id="gradient-label">Gradient</h2><div id="gradient-swatches" class="swatches"></div>
+      <p class="hint">Takes over the whole window; paint on top of it afterwards</p>
+      <h2>Rotation</h2><div id="flows" class="pills"></div>
+      <h2>Rotation Speed</h2><div id="spins" class="pills"></div>
+      <p class="hint">Medium is one lap a minute; the main Speed slider scales everything</p>
+    </section>
+    <section id="rings" hidden>
+      <h2 id="pair-label">Ring Colours</h2><div id="pair-swatches" class="swatches"></div>
+      <p class="hint">Paints the outer ring one colour and the inner ring and centre the other.</p>
+    </section>
+    <section id="paint" hidden>
+      <div class="picker">
+        <div class="wheel"><canvas id="wheel" width="200" height="200" aria-label="Brush colour wheel"></canvas><div id="cursor"></div></div>
+        <div id="brightness" role="slider" tabindex="0" aria-label="Brush brightness" aria-valuemin="0" aria-valuemax="100"><div id="brightness-cursor"></div></div>
+        <div id="brush-preview"></div>
+      </div>
+      <p id="brush-value" class="hint"></p><div id="quick" class="quick"></div>
+      <button id="fill" type="button">Fill all</button>
+      <p class="hint">Touch a pane to give it this colour. Painted panes keep it; the rest follow the gradient. Brightness comes from the animation either way.</p>
+    </section>
+    <section><h2>Animation</h2><div id="anims" class="tiles" aria-label="Brightness choreographies"></div></section>
+    <section>
+      <h2>Looks</h2>
+      <div class="save-look"><input id="look-name" aria-label="New Look name" placeholder="Name this Look" maxlength="160"><button id="save-look" type="button">Save Look</button></div>
+      <p id="looks-empty" class="hint">No saved GracePaint Looks.</p><div id="looks"></div>
+    </section>
+  </div>
+</body>
+</html>

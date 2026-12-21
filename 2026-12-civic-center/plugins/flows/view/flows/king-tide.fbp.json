@@ -1,0 +1,342 @@
+{
+  "name": "king-tide",
+  "context": "wavegrid-flow",
+  "title": "King Tide at City Hall",
+  "about": "A slow tide floods the low ground in Bay blue; dry land stays granite gold.",
+  "nodes": [
+    {
+      "name": "terrain",
+      "type": "terrain:terraform",
+      "props": [
+        {
+          "name": "edits",
+          "value": [
+            {
+              "op": "raise",
+              "x": 0.15,
+              "z": 0.2,
+              "radius": 0.5,
+              "strength": 0.45
+            },
+            {
+              "op": "lower",
+              "x": 0.9,
+              "z": 0.85,
+              "radius": 0.55,
+              "strength": 0.35
+            },
+            {
+              "op": "raise",
+              "x": 0.55,
+              "z": 0.4,
+              "radius": 0.25,
+              "strength": 0.25
+            }
+          ]
+        }
+      ],
+      "meta": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "name": "height",
+      "type": "terrain:depth",
+      "meta": {
+        "x": 0,
+        "y": 120
+      }
+    },
+    {
+      "name": "clock",
+      "type": "in:time",
+      "props": [
+        {
+          "name": "speed",
+          "value": 1
+        }
+      ],
+      "meta": {
+        "x": 0,
+        "y": 240
+      }
+    },
+    {
+      "name": "tide",
+      "type": "math:sine",
+      "props": [
+        {
+          "name": "freq",
+          "value": 0.025
+        },
+        {
+          "name": "amp",
+          "value": 0.28
+        },
+        {
+          "name": "offset",
+          "value": 0.3
+        }
+      ],
+      "meta": {
+        "x": 240,
+        "y": 240
+      }
+    },
+    {
+      "name": "dry",
+      "type": "terrain:tide",
+      "props": [
+        {
+          "name": "soft",
+          "value": 0.06
+        }
+      ],
+      "meta": {
+        "x": 480,
+        "y": 120
+      }
+    },
+    {
+      "name": "uv",
+      "type": "in:uv",
+      "meta": {
+        "x": 0,
+        "y": 360
+      }
+    },
+    {
+      "name": "swell",
+      "type": "math:noise",
+      "props": [
+        {
+          "name": "scale",
+          "value": 3
+        }
+      ],
+      "meta": {
+        "x": 240,
+        "y": 360
+      }
+    },
+    {
+      "name": "sea",
+      "type": "math:mix",
+      "props": [
+        {
+          "name": "a",
+          "value": 35
+        },
+        {
+          "name": "b",
+          "value": 85
+        }
+      ],
+      "meta": {
+        "x": 480,
+        "y": 300
+      }
+    },
+    {
+      "name": "hue",
+      "type": "math:mix",
+      "props": [
+        {
+          "name": "a",
+          "value": 205
+        },
+        {
+          "name": "b",
+          "value": 42
+        }
+      ],
+      "meta": {
+        "x": 720,
+        "y": 60
+      }
+    },
+    {
+      "name": "sat",
+      "type": "math:mix",
+      "props": [
+        {
+          "name": "a",
+          "value": 95
+        },
+        {
+          "name": "b",
+          "value": 55
+        }
+      ],
+      "meta": {
+        "x": 720,
+        "y": 180
+      }
+    },
+    {
+      "name": "lit",
+      "type": "math:mix",
+      "props": [
+        {
+          "name": "b",
+          "value": 90
+        }
+      ],
+      "meta": {
+        "x": 720,
+        "y": 300
+      }
+    },
+    {
+      "name": "out",
+      "type": "core:graphOutput",
+      "meta": {
+        "x": 960,
+        "y": 180
+      }
+    }
+  ],
+  "edges": [
+    {
+      "src": {
+        "node": "clock",
+        "port": "value"
+      },
+      "dst": {
+        "node": "tide",
+        "port": "in"
+      }
+    },
+    {
+      "src": {
+        "node": "height",
+        "port": "value"
+      },
+      "dst": {
+        "node": "dry",
+        "port": "in"
+      }
+    },
+    {
+      "src": {
+        "node": "tide",
+        "port": "value"
+      },
+      "dst": {
+        "node": "dry",
+        "port": "level"
+      }
+    },
+    {
+      "src": {
+        "node": "uv",
+        "port": "u"
+      },
+      "dst": {
+        "node": "swell",
+        "port": "x"
+      }
+    },
+    {
+      "src": {
+        "node": "uv",
+        "port": "v"
+      },
+      "dst": {
+        "node": "swell",
+        "port": "y"
+      }
+    },
+    {
+      "src": {
+        "node": "clock",
+        "port": "value"
+      },
+      "dst": {
+        "node": "swell",
+        "port": "z"
+      }
+    },
+    {
+      "src": {
+        "node": "swell",
+        "port": "value"
+      },
+      "dst": {
+        "node": "sea",
+        "port": "t"
+      }
+    },
+    {
+      "src": {
+        "node": "dry",
+        "port": "value"
+      },
+      "dst": {
+        "node": "hue",
+        "port": "t"
+      }
+    },
+    {
+      "src": {
+        "node": "dry",
+        "port": "value"
+      },
+      "dst": {
+        "node": "sat",
+        "port": "t"
+      }
+    },
+    {
+      "src": {
+        "node": "sea",
+        "port": "value"
+      },
+      "dst": {
+        "node": "lit",
+        "port": "a"
+      }
+    },
+    {
+      "src": {
+        "node": "dry",
+        "port": "value"
+      },
+      "dst": {
+        "node": "lit",
+        "port": "t"
+      }
+    },
+    {
+      "src": {
+        "node": "hue",
+        "port": "value"
+      },
+      "dst": {
+        "node": "out",
+        "port": "h"
+      }
+    },
+    {
+      "src": {
+        "node": "sat",
+        "port": "value"
+      },
+      "dst": {
+        "node": "out",
+        "port": "s"
+      }
+    },
+    {
+      "src": {
+        "node": "lit",
+        "port": "value"
+      },
+      "dst": {
+        "node": "out",
+        "port": "b"
+      }
+    }
+  ]
+}

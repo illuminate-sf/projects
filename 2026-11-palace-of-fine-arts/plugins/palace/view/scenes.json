@@ -1,0 +1,306 @@
+[
+  {
+    "name": "Monument",
+    "params": {
+      "stops": [
+        [
+          40,
+          100
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "flow": "duo",
+      "span": 1,
+      "spin": 0,
+      "anim": "trade",
+      "who": "both"
+    }
+  },
+  {
+    "name": "Golden Hour",
+    "params": {
+      "stops": [
+        [
+          335,
+          70
+        ],
+        [
+          20,
+          90
+        ],
+        [
+          45,
+          100
+        ]
+      ],
+      "flow": "tide",
+      "span": 1,
+      "spin": 1,
+      "anim": "breathe",
+      "who": "both"
+    }
+  },
+  {
+    "name": "Lagoon",
+    "params": {
+      "stops": [
+        [
+          185,
+          90
+        ],
+        [
+          210,
+          95
+        ],
+        [
+          250,
+          80
+        ]
+      ],
+      "flow": "scroll",
+      "span": 0.5,
+      "spin": 1,
+      "anim": "shimmer",
+      "who": "both"
+    }
+  },
+  {
+    "name": "Rotunda",
+    "params": {
+      "stops": [
+        [
+          340,
+          80
+        ],
+        [
+          15,
+          70
+        ],
+        [
+          45,
+          90
+        ],
+        [
+          30,
+          50
+        ]
+      ],
+      "flow": "mirror",
+      "span": 1,
+      "spin": 1,
+      "anim": "bloom",
+      "who": "both"
+    }
+  },
+  {
+    "name": "Colonnade",
+    "params": {
+      "stops": [
+        [
+          40,
+          100
+        ],
+        [
+          40,
+          45
+        ]
+      ],
+      "flow": "duo",
+      "span": 1,
+      "spin": 0,
+      "anim": "sweep",
+      "who": "cannon"
+    }
+  },
+  {
+    "name": "Aurora",
+    "params": {
+      "stops": [
+        [
+          150,
+          90
+        ],
+        [
+          175,
+          85
+        ],
+        [
+          270,
+          80
+        ],
+        [
+          330,
+          60
+        ]
+      ],
+      "flow": "scroll",
+      "span": 1,
+      "spin": 1,
+      "anim": "twinkle",
+      "who": "both"
+    }
+  },
+  {
+    "name": "Ember",
+    "params": {
+      "stops": [
+        [
+          0,
+          100
+        ],
+        [
+          20,
+          100
+        ],
+        [
+          40,
+          100
+        ],
+        [
+          10,
+          60
+        ]
+      ],
+      "flow": "mirror",
+      "span": 1,
+      "spin": 0.5,
+      "anim": "beacon",
+      "who": "both"
+    }
+  },
+  {
+    "name": "Twilight",
+    "params": {
+      "stops": [
+        [
+          260,
+          85
+        ],
+        [
+          300,
+          70
+        ],
+        [
+          20,
+          85
+        ]
+      ],
+      "flow": "counter",
+      "span": 0.5,
+      "spin": 1,
+      "anim": "solid",
+      "who": "both"
+    }
+  },
+  {
+    "name": "Stained Glass",
+    "params": {
+      "stops": [
+        [
+          225,
+          95
+        ],
+        [
+          275,
+          90
+        ],
+        [
+          345,
+          85
+        ],
+        [
+          40,
+          95
+        ]
+      ],
+      "flow": "weave",
+      "span": 1,
+      "spin": 0.5,
+      "anim": "pairs",
+      "who": "both"
+    }
+  },
+  {
+    "name": "Moonlight",
+    "params": {
+      "stops": [
+        [
+          210,
+          25
+        ],
+        [
+          200,
+          60
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "flow": "tide",
+      "span": 1,
+      "spin": 0.5,
+      "anim": "rainfall",
+      "who": "both"
+    }
+  },
+  {
+    "name": "Ice & Fire",
+    "params": {
+      "stops": [
+        [
+          200,
+          90
+        ],
+        [
+          20,
+          100
+        ]
+      ],
+      "flow": "duo",
+      "span": 1,
+      "spin": 0,
+      "anim": "duoBreathe",
+      "who": "both"
+    }
+  },
+  {
+    "name": "Spectrum",
+    "params": {
+      "stops": [
+        [
+          0,
+          90
+        ],
+        [
+          60,
+          90
+        ],
+        [
+          120,
+          90
+        ],
+        [
+          180,
+          90
+        ],
+        [
+          240,
+          90
+        ],
+        [
+          300,
+          90
+        ]
+      ],
+      "flow": "scroll",
+      "span": 1,
+      "spin": 2,
+      "anim": "solid",
+      "who": "both"
+    }
+  }
+]

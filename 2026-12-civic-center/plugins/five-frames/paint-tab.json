@@ -1,0 +1,9 @@
+{
+  "id": "paint",
+  "label": "Frames Paint",
+  "showWhen": {
+    "topology": "grid"
+  },
+  "view": "view/paint.html",
+  "paint": true
+}

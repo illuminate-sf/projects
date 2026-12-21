@@ -1,0 +1,9 @@
+{
+  "id": "palace",
+  "label": "Palace",
+  "showWhen": {
+    "fixtureKind": "projector"
+  },
+  "view": "view/index.html",
+  "paint": true
+}

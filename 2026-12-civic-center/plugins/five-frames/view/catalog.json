@@ -1,0 +1,62 @@
+{
+  "groups": [
+    {
+      "id": "across",
+      "label": "Across the frames",
+      "tiles": [
+        { "mode": "step", "name": "Frame by Frame", "about": "One frame at a time, F1 to F5" },
+        { "mode": "bounce", "name": "Ping Pong", "about": "One frame runs to the end and back" },
+        { "mode": "comet", "name": "Comet", "about": "A soft head sweeps the frames with a fading tail" },
+        { "mode": "build", "name": "Stack Up", "about": "Frames switch on one by one, then off in order" },
+        { "mode": "bloom", "name": "Bloom", "about": "Opens from the middle frame out to the edges and back" },
+        { "mode": "alternate", "name": "Call & Response", "about": "Odd and even frames answer each other" },
+        { "mode": "rollcall", "name": "Roll Call", "about": "Each frame takes the lead while the others glow low" }
+      ]
+    },
+    {
+      "id": "inside",
+      "label": "Along the frames",
+      "tiles": [
+        { "mode": "cascade", "name": "Waterfall", "about": "Light runs along every frame, offset frame to frame" },
+        { "mode": "rise", "name": "Rising Tide", "about": "All frames fill from one end, then drain" },
+        { "mode": "relay", "name": "Relay", "about": "One beam snakes along F1, back along F2, along F3…" },
+        { "mode": "staircase", "name": "Staircase", "about": "A diagonal wave sweeps across all thirty cannons" }
+      ]
+    },
+    {
+      "id": "field",
+      "label": "The whole field",
+      "tiles": [
+        { "mode": "spiral", "name": "Spiral", "about": "Winds in from the outer cannons to the heart of the field, then unwinds" },
+        { "mode": "ripple", "name": "Ripple", "about": "Rings spread from the centre of F3 out to the corners" },
+        { "mode": "crossing", "name": "Crossing", "about": "Two diagonal waves pass through each other in an X" },
+        { "mode": "checker", "name": "Checkerboard", "about": "Every other cannon swaps on the beat" },
+        { "mode": "join", "name": "One by One", "about": "Cannons join one at a time until all thirty shine, then leave in reverse" }
+      ]
+    },
+    {
+      "id": "colour",
+      "label": "Colour in motion",
+      "featured": true,
+      "tiles": [
+        { "mode": "wash", "name": "Colour Wash", "about": "Every cannon bright while the gradient rolls frame to frame" },
+        { "mode": "chase", "name": "Colour Chase", "about": "The gradient runs along every frame at full brightness" },
+        { "mode": "pinwheel", "name": "Pinwheel", "about": "Colours turn around the middle of the field" },
+        { "mode": "kaleido", "name": "Kaleidoscope", "about": "Mirrored colours bloom out from the centre" },
+        { "mode": "breathe", "name": "Breathe", "about": "The whole field drifts through the gradient, breathing gently" },
+        { "mode": "confetti", "name": "Confetti", "about": "Each cannon jumps to a new gradient colour on the beat" }
+      ]
+    },
+    {
+      "id": "together",
+      "label": "All together",
+      "tiles": [
+        { "mode": "solid", "name": "Solid", "about": "Every cannon on: just the colours" },
+        { "mode": "heartbeat", "name": "Heartbeat", "about": "Every frame pulses lub-dub" },
+        { "mode": "sparkle", "name": "Sparkle", "about": "Random cannons twinkle across the field" },
+        { "mode": "unity", "name": "Many → One", "about": "Each frame in its own colour gathers into one, then parts" },
+        { "mode": "program", "name": "Show Program", "about": "Plays every animation in turn with fades between" }
+      ]
+    }
+  ]
+}

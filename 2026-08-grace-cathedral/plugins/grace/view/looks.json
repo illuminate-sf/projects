@@ -1,0 +1,136 @@
+[
+  {
+    "id": "shape",
+    "label": "Shapes",
+    "tiles": [
+      {
+        "name": "Two Tone",
+        "mode": "shape-two-tone"
+      },
+      {
+        "name": "Halo",
+        "mode": "shape-halo"
+      },
+      {
+        "name": "Core",
+        "mode": "shape-core"
+      },
+      {
+        "name": "Spokes",
+        "mode": "shape-spokes"
+      },
+      {
+        "name": "Cross",
+        "mode": "shape-cross"
+      }
+    ]
+  },
+  {
+    "id": "motion",
+    "label": "Droplets & Chases",
+    "tiles": [
+      {
+        "name": "Droplet",
+        "mode": "motion-droplet"
+      },
+      {
+        "name": "Sink",
+        "mode": "motion-sink"
+      },
+      {
+        "name": "Rainfall",
+        "mode": "motion-rainfall"
+      },
+      {
+        "name": "Chase",
+        "mode": "motion-chase"
+      },
+      {
+        "name": "Counter",
+        "mode": "motion-counter"
+      },
+      {
+        "name": "Comet",
+        "mode": "motion-comet"
+      },
+      {
+        "name": "Swap",
+        "mode": "motion-swap"
+      },
+      {
+        "name": "Breathe",
+        "mode": "motion-breathe"
+      },
+      {
+        "name": "Vortex",
+        "mode": "motion-vortex"
+      },
+      {
+        "name": "Beacon",
+        "mode": "motion-beacon"
+      }
+    ]
+  },
+  {
+    "id": "gradient",
+    "label": "Slow Gradients",
+    "tiles": [
+      {
+        "name": "Wheel",
+        "mode": "gradient-wheel"
+      },
+      {
+        "name": "Counter",
+        "mode": "gradient-counter"
+      },
+      {
+        "name": "Sweep",
+        "mode": "gradient-sweep"
+      },
+      {
+        "name": "Spiral",
+        "mode": "gradient-spiral"
+      },
+      {
+        "name": "Petals",
+        "mode": "gradient-petals"
+      },
+      {
+        "name": "Rings",
+        "mode": "gradient-rings"
+      },
+      {
+        "name": "Tide",
+        "mode": "gradient-tide"
+      },
+      {
+        "name": "Pendulum",
+        "mode": "gradient-pendulum"
+      },
+      {
+        "name": "Drift",
+        "mode": "gradient-drift"
+      },
+      {
+        "name": "Glow",
+        "mode": "gradient-glow"
+      },
+      {
+        "name": "Breathe",
+        "mode": "gradient-breathe"
+      },
+      {
+        "name": "Embers",
+        "mode": "gradient-embers"
+      },
+      {
+        "name": "Bloom",
+        "mode": "gradient-bloom"
+      },
+      {
+        "name": "Still",
+        "mode": "gradient-still"
+      }
+    ]
+  }
+]

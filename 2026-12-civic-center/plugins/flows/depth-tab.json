@@ -1,0 +1,5 @@
+{
+  "id": "civic-depth",
+  "label": "Depth Paint",
+  "view": "view/depth.html"
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Palace</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model.js"></script>
+  <script defer src="controller.js"></script>
+</head>
+<body>
+  <p id="status" role="status">Loading Palace…</p>
+  <div id="error" role="alert" hidden></div>
+  <div id="app" hidden>
+    <nav aria-label="Palace sections" id="tabs"></nav>
+    <button id="clear-paint" class="small" hidden>Clear paint</button>
+    <main id="content"></main>
+    <section class="card" id="trim">
+      <h2>Trim</h2>
+      <label>Cannons <input aria-label="Cannons trim" type="range" min="0" max="100" data-param="cannon"><output id="cannon-value"></output></label>
+      <label>Projectors <input aria-label="Projectors trim" type="range" min="0" max="100" data-param="projector"><output id="projector-value"></output></label>
+    </section>
+    <div class="transport"><button id="start">Start</button><button id="stop">Stop</button></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "id": "pride",
+  "label": "Pride",
+  "showWhen": "always",
+  "view": "view/index.html"
+}

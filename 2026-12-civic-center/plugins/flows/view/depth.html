@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Depth Paint</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model.js"></script>
+  <script defer src="bridge.js"></script>
+  <script defer src="depth.js"></script>
+</head>
+<body>
+  <p id="status" role="status">Loading Depth Paint…</p>
+  <div id="app" hidden>
+    <section class="card">
+      <h2>Paint the ground the lasers see</h2>
+      <canvas id="canvas" width="480" height="480" aria-label="Depth map canvas"></canvas>
+    </section>
+    <section class="card">
+      <div class="row" id="tools" role="group" aria-label="Brush"></div>
+      <div class="row">
+        <label>Size <input id="radius" type="range" min="4" max="45" value="18"></label>
+        <label>Strength <input id="strength" type="range" min="2" max="60" value="20"></label>
+      </div>
+      <div class="row">
+        <button id="undo">Undo stroke</button>
+        <button id="clear">Clear</button>
+        <span id="count"></span>
+      </div>
+    </section>
+    <details class="card">
+      <summary>Height grid exchange</summary>
+      <p>Paste a height grid to light it, or copy the painted field as a height grid.</p>
+      <textarea id="grid" rows="4" style="width:100%" aria-label="HeightGrid JSON"></textarea>
+      <div class="row"><button id="import">Use pasted grid</button><button id="drop">Drop grid</button><button id="export">Copy painted grid</button></div>
+    </details>
+    <div class="transport"><button id="start">Start</button><button id="stop">Stop</button></div>
+  </div>
+</body>
+</html>

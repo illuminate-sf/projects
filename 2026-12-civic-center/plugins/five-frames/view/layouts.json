@@ -1,0 +1,10 @@
+[
+  {"key": "frame", "name": "By frame", "hint": "One colour per frame, F1 to F5 along the gradient"},
+  {"key": "along", "name": "Along", "hint": "The gradient runs along every frame, left to right"},
+  {"key": "diagonal", "name": "Diagonal", "hint": "Corner to corner across the field"},
+  {"key": "centre", "name": "From centre", "hint": "The middle of the field out to the corners"},
+  {"key": "flow", "name": "Flow", "hint": "The gradient travels from frame to frame"},
+  {"key": "drift", "name": "Drift", "hint": "The gradient travels along the frames"},
+  {"key": "swirl", "name": "Swirl", "hint": "The gradient wrapped round the field, turning"},
+  {"key": "tide", "name": "Tide", "hint": "The whole field one colour, drifting through the gradient"}
+]

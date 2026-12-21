@@ -1,0 +1,18 @@
+[
+  {"label": "White", "h": 0, "s": 0},
+  {"label": "Warm White", "h": 35, "s": 25},
+  {"label": "Red", "h": 0, "s": 100},
+  {"label": "Orange", "h": 25, "s": 100},
+  {"label": "Gold", "h": 40, "s": 100},
+  {"label": "Yellow", "h": 55, "s": 100},
+  {"label": "Lime", "h": 90, "s": 100},
+  {"label": "Green", "h": 120, "s": 100},
+  {"label": "Teal", "h": 165, "s": 100},
+  {"label": "Cyan", "h": 185, "s": 100},
+  {"label": "Sky", "h": 200, "s": 85},
+  {"label": "Blue", "h": 220, "s": 100},
+  {"label": "Indigo", "h": 250, "s": 100},
+  {"label": "Purple", "h": 280, "s": 100},
+  {"label": "Magenta", "h": 305, "s": 100},
+  {"label": "Pink", "h": 330, "s": 80}
+]

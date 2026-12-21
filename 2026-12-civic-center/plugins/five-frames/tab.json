@@ -1,0 +1,8 @@
+{
+  "id": "five-frames",
+  "label": "Five Frames",
+  "showWhen": {
+    "topology": "grid"
+  },
+  "view": "view/index.html"
+}

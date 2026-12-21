@@ -1,0 +1,9 @@
+{
+  "wavegrid": "project",
+  "version": 1,
+  "name": "2026-12-sutro-baths",
+  "description": "Local-only Lands End Lookout roof visualization (one row of 50 cannons).",
+  "config": {
+    "layout": { "kind": "grid", "rows": 1, "cols": 50 }
+  }
+}

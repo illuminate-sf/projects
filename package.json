@@ -1,0 +1,11 @@
+{
+  "name": "wavegrid-projects",
+  "private": true,
+  "packageManager": "pnpm@10.34.5",
+  "scripts": {
+    "validate": "node scripts/validate.cjs"
+  },
+  "devDependencies": {
+    "@wavegrid/settings": "1.7.0"
+  }
+}

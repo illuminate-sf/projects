@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Frames Paint</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="model.js" defer></script>
+  <script src="shared.js" defer></script>
+  <script src="paint.js" defer></script>
+</head>
+<body>
+  <p id="status" role="status">Loading Frames Paint…</p>
+  <p id="error" role="alert" hidden></p>
+  <div id="app" hidden>
+    <div class="transport">
+      <label class="level"><span>Level</span><input id="level" type="range" min="0" max="100" step="1"><output id="level-value"></output></label>
+      <button id="start" type="button">Start</button>
+      <button id="stop" type="button">Stop</button>
+    </div>
+    <section class="card featured-anims" id="featured-anims">
+      <h2>Colour in motion</h2>
+      <div class="tiles" id="featured-tiles"></div>
+    </section>
+    <section class="card">
+      <canvas id="field" class="field-canvas" width="480" height="300" aria-label="The 30 cannons, F1 on top; touch to paint"></canvas>
+      <div class="segmented tabs" id="mode">
+        <button type="button" data-value="gradients">Gradients</button><button type="button" data-value="paint">Paint</button>
+        <button id="clear" type="button">Clear paint</button>
+      </div>
+      <div id="gradients-panel">
+        <div class="swatches" id="gradients"></div>
+        <h2 class="sub">Colours</h2>
+        <div class="chips" id="colors"></div>
+        <h2 class="sub">Colour layout</h2>
+        <div class="pills" id="layout"></div>
+        <h2 class="sub">Colour speed</h2>
+        <div class="pills" id="spin"></div>
+      </div>
+      <div id="paint-panel" hidden>
+        <p class="hint">Pick a colour, then touch cannons above or on the main grid. Painted cannons keep their colour through every animation.</p>
+        <div class="picker">
+          <div class="wheel"><canvas id="wheel" width="400" height="400" aria-label="Colour wheel"></canvas><div id="cursor"></div></div>
+          <div class="brush"><div id="brush-preview"></div><button id="fill" type="button">Fill all</button></div>
+        </div>
+        <div class="quick" id="quick"></div>
+      </div>
+    </section>
+    <section class="card">
+      <h2>Looks</h2>
+      <div class="save-look"><input id="look-name" maxlength="160" placeholder="Name this look" aria-label="Look name"><button id="save-look" type="button">Save</button></div>
+      <p class="hint" id="looks-empty">No saved looks yet.</p>
+      <div id="looks"></div>
+    </section>
+    <details class="card" id="advanced-animations">
+      <summary>Advanced animations</summary>
+      <div class="tiles small" id="tiles"></div>
+    </details>
+  </div>
+</body>
+</html>

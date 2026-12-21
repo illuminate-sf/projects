@@ -1,0 +1,107 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    devDependencies:
+      '@wavegrid/settings':
+        specifier: 1.7.0
+        version: 1.7.0
+
+packages:
+
+  '@wavegrid/aircraft-lockout@0.3.0':
+    resolution: {integrity: sha512-6MPrrp7sY1nC9ISKTGeLEIAw/1lA2pLfZOLtXv1n0sU3q/dZWxBrZQ1SQ0EqGXrII4bVq9QoT2X9iKNi0aocxA==}
+
+  '@wavegrid/aircraft-notifications@0.3.0':
+    resolution: {integrity: sha512-zuS1o/TqFxrVQASiZ/mpphk4rRZYf0BrRiEvDGrJPjc5j9PcL7b2CyTI8sHzplo/45xeCKAKMiFRFUXqdR5+sA==}
+
+  '@wavegrid/animations@1.5.0':
+    resolution: {integrity: sha512-AFR8IkQlBmFt55Hj9J4pqzfU0CH4SVzDRCkPvNIk0eqDbFW/4ZceYQYjxb7Zb3FMtqCeuid8LfGvGs77OwfDjg==}
+
+  '@wavegrid/extensions@1.5.0':
+    resolution: {integrity: sha512-uyBiPVvRN/y/45o6MfG8yXKAr5w5+pkDjgMft5kYK5KM5CVevsaHojlYrfEL3/hnyRx+dVSXmbnQNniZDbkIXQ==}
+
+  '@wavegrid/fixture-bindings@0.3.0':
+    resolution: {integrity: sha512-3aVQ+qO5qyYuXdf4VG3ZPFlzXdac26u0SSlJil7LaroqfEGg4MHd7MRjNpLPYYyhqJbhtY321nePwbfYZKWhnA==}
+
+  '@wavegrid/layout@1.8.0':
+    resolution: {integrity: sha512-509wolbI3y4u+wbOdxZokLyypyAH1daY9jFoQjmha07C4h4UgrkJ5XITZO9PaTz3uvb47Hoi0EdA5d/nhyYpig==}
+
+  '@wavegrid/settings@1.7.0':
+    resolution: {integrity: sha512-lsIcpFf/WITDyasMblREXVdUotqYyQYIqNQ8UFA9DnVVylGvWD6mXhrCv+31ttxYqLxkzM5amBuYrSZowgUhmw==}
+
+  '@wavegrid/stations@1.4.0':
+    resolution: {integrity: sha512-D9YANGGJ1sF3kJtGM4JSw/ezSFys09woCmVTDCRrso7wtaofLFzFOE1A7VVqMxCAQXqTjUze1ZkRnE0pMZ4Sng==}
+
+  appstash@0.11.0:
+    resolution: {integrity: sha512-q5gPP/TL8LPJvZ3zanErFHZL8Miv1ibROpyWvSnQBqoA/2NFaM7XAnGaEyOauQqa4GEQlZCSlRCFaRf4LOureQ==}
+
+  appstash@0.8.2:
+    resolution: {integrity: sha512-Lnq3NcsDE4fQA533gLSP+qZyv9ZzAu1nsIUzcG59yEM+pKH+gA5rCeWCtL/owp7IphryDb0cR4EsSsKFa5JxSw==}
+
+  argparse@2.0.1:
+    resolution: {integrity: sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==}
+
+  confstash@0.1.7:
+    resolution: {integrity: sha512-AaXEH4Jobk781anTKPYiUCcBU9kyBeM7S1eE5dD4/RtTPcndRL3szo0PkeaeAA7ozv+oS+WBu7QNN5YMSYSzcQ==}
+
+  js-yaml@4.3.3:
+    resolution: {integrity: sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==}
+    hasBin: true
+
+snapshots:
+
+  '@wavegrid/aircraft-lockout@0.3.0':
+    dependencies:
+      '@wavegrid/aircraft-notifications': 0.3.0
+      '@wavegrid/extensions': 1.5.0
+
+  '@wavegrid/aircraft-notifications@0.3.0': {}
+
+  '@wavegrid/animations@1.5.0':
+    dependencies:
+      '@wavegrid/layout': 1.8.0
+
+  '@wavegrid/extensions@1.5.0': {}
+
+  '@wavegrid/fixture-bindings@0.3.0': {}
+
+  '@wavegrid/layout@1.8.0':
+    dependencies:
+      '@wavegrid/aircraft-lockout': 0.3.0
+      '@wavegrid/fixture-bindings': 0.3.0
+      '@wavegrid/stations': 1.4.0
+      confstash: 0.1.7
+
+  '@wavegrid/settings@1.7.0':
+    dependencies:
+      '@wavegrid/animations': 1.5.0
+      '@wavegrid/fixture-bindings': 0.3.0
+      '@wavegrid/layout': 1.8.0
+      '@wavegrid/stations': 1.4.0
+      appstash: 0.8.2
+
+  '@wavegrid/stations@1.4.0':
+    dependencies:
+      '@wavegrid/extensions': 1.5.0
+      '@wavegrid/fixture-bindings': 0.3.0
+
+  appstash@0.11.0: {}
+
+  appstash@0.8.2: {}
+
+  argparse@2.0.1: {}
+
+  confstash@0.1.7:
+    dependencies:
+      appstash: 0.11.0
+      js-yaml: 4.3.3
+
+  js-yaml@4.3.3:
+    dependencies:
+      argparse: 2.0.1

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flows</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model.js"></script>
+  <script defer src="bridge.js"></script>
+  <script defer src="flows.js"></script>
+</head>
+<body>
+  <p id="status" role="status">Loading flows…</p>
+  <div id="app" hidden>
+    <section class="card">
+      <h2>Flow programs</h2>
+      <div class="grid" id="flows"></div>
+    </section>
+    <section class="card" id="detail" hidden>
+      <h2 id="title"></h2>
+      <p id="about"></p>
+      <svg id="diagram" role="img" aria-label="Flow graph"></svg>
+      <label>Level <input id="level" type="range" min="0" max="100" value="100"><output id="level-value"></output></label>
+    </section>
+    <div class="transport"><button id="start">Start</button><button id="stop">Stop</button></div>
+  </div>
+</body>
+</html>

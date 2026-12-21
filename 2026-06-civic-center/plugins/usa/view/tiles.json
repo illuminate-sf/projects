@@ -1,0 +1,392 @@
+[
+  {
+    "label": "USA 250 — Static",
+    "tiles": [
+      {
+        "mode": "usa-s-Flag Classic",
+        "name": "Flag Classic",
+        "gradient": "linear-gradient(180deg, #BF0A30 14%, #FFF 14% 28%, #BF0A30 28% 42%, #002868 42%)"
+      },
+      {
+        "mode": "usa-s-Flag V2",
+        "name": "Flag V2",
+        "gradient": "linear-gradient(180deg, #BF0A30, #FFFFFF, #BF0A30, #002868)"
+      },
+      {
+        "mode": "usa-s-Flag",
+        "name": "Flag",
+        "gradient": "linear-gradient(180deg, #BF0A30, #FFFFFF, #002868)"
+      },
+      {
+        "mode": "usa-s-Columns",
+        "name": "Columns",
+        "gradient": "linear-gradient(90deg, #BF0A30, #FFFFFF, #002868)"
+      },
+      {
+        "mode": "usa-s-Diagonal",
+        "name": "Diagonal",
+        "gradient": "linear-gradient(135deg, #BF0A30, #FFFFFF, #002868)"
+      },
+      {
+        "mode": "usa-s-Solid Red",
+        "name": "Solid Red",
+        "gradient": "linear-gradient(135deg, #BF0A30, #990820)"
+      },
+      {
+        "mode": "usa-s-Solid Blue",
+        "name": "Solid Blue",
+        "gradient": "linear-gradient(135deg, #002868, #001845)"
+      },
+      {
+        "mode": "usa-s-Solid White",
+        "name": "Solid White",
+        "gradient": "linear-gradient(135deg, #FFFFFF, #DDDDDD)"
+      },
+      {
+        "mode": "usa-s-Checker",
+        "name": "Checker",
+        "gradient": "conic-gradient(#BF0A30 25%, #002868 25% 50%, #BF0A30 50% 75%, #002868 75%)"
+      },
+      {
+        "mode": "usa-s-Stars",
+        "name": "Stars",
+        "gradient": "radial-gradient(circle, #FFFFFF 20%, #002868 20% 100%)"
+      },
+      {
+        "mode": "usa-s-Cross",
+        "name": "Cross",
+        "gradient": "linear-gradient(0deg, #002868 40%, #BF0A30 40% 60%, #002868 60%)"
+      },
+      {
+        "mode": "usa-s-Diamond",
+        "name": "Diamond",
+        "gradient": "conic-gradient(#BF0A30, #FFFFFF, #002868, #FFFFFF, #BF0A30)"
+      },
+      {
+        "mode": "usa-s-US Flag",
+        "name": "US Flag",
+        "gradient": "linear-gradient(180deg, #BF0A30, #FFFFFF, #BF0A30, #FFFFFF, #002868)"
+      },
+      {
+        "mode": "usa-s-Bold Stripes",
+        "name": "Bold Stripes",
+        "gradient": "linear-gradient(180deg, #BF0A30 50%, #FFFFFF 50%)"
+      },
+      {
+        "mode": "usa-s-Vertical Stripes",
+        "name": "Vertical Stripes",
+        "gradient": "linear-gradient(90deg, #BF0A30 50%, #FFFFFF 50%)"
+      },
+      {
+        "mode": "usa-s-Star Field",
+        "name": "Star Field",
+        "gradient": "radial-gradient(circle, #FFFFFF 15%, #002868 15%)"
+      },
+      {
+        "mode": "usa-s-Old Glory",
+        "name": "Old Glory",
+        "gradient": "linear-gradient(180deg, #BF0A30 14%, #FFF 14% 28%, #BF0A30 28% 42%, #FFF 42% 57%, #002868 57%)"
+      },
+      {
+        "mode": "usa-s-Glory Stars",
+        "name": "Glory Stars",
+        "gradient": "linear-gradient(180deg, #BF0A30 14%, #FFF 28%, #002868 57%)"
+      }
+    ]
+  },
+  {
+    "label": "USA 250 — Animated",
+    "tiles": [
+      {
+        "mode": "usa-Flow",
+        "name": "Flow",
+        "gradient": "linear-gradient(180deg, #BF0A30, #FFFFFF, #002868)"
+      },
+      {
+        "mode": "usa-Rotate",
+        "name": "Rotate",
+        "gradient": "linear-gradient(90deg, #BF0A30, #FFFFFF, #002868, #BF0A30)"
+      },
+      {
+        "mode": "usa-Ring",
+        "name": "Ring",
+        "gradient": "conic-gradient(#BF0A30, #FFFFFF, #002868, #BF0A30)"
+      },
+      {
+        "mode": "usa-Breathe",
+        "name": "Breathe",
+        "gradient": "radial-gradient(circle, #FFFFFF, #BF0A30, #002868)"
+      },
+      {
+        "mode": "usa-Wave",
+        "name": "Wave",
+        "gradient": "linear-gradient(135deg, #BF0A30, #FFFFFF, #002868)"
+      },
+      {
+        "mode": "usa-Pinwheel",
+        "name": "Pinwheel",
+        "gradient": "conic-gradient(#BF0A30, #FFFFFF, #002868, #BF0A30)"
+      },
+      {
+        "mode": "usa-Sparkle",
+        "name": "Sparkle",
+        "gradient": "radial-gradient(circle, #FFFFFF 10%, #BF0A30 50%, #002868)"
+      },
+      {
+        "mode": "usa-Cascade",
+        "name": "Cascade",
+        "gradient": "linear-gradient(180deg, #BF0A30 0%, #FFFFFF 50%, #002868 100%)"
+      },
+      {
+        "mode": "usa-Pulse",
+        "name": "Pulse",
+        "gradient": "radial-gradient(circle, #BF0A30, #002868)"
+      },
+      {
+        "mode": "usa-March",
+        "name": "March",
+        "gradient": "linear-gradient(90deg, #BF0A30, #002868, #BF0A30, #002868)"
+      },
+      {
+        "mode": "usa-Firework",
+        "name": "Firework",
+        "gradient": "radial-gradient(circle, #FFFFFF, #BF0A30 40%, #002868)"
+      },
+      {
+        "mode": "usa-Spiral",
+        "name": "Spiral",
+        "gradient": "conic-gradient(#BF0A30, #FFFFFF, #002868, #BF0A30)"
+      },
+      {
+        "mode": "usa-Strobe",
+        "name": "Strobe",
+        "gradient": "linear-gradient(90deg, #BF0A30, #FFFFFF, #002868, #FFFFFF)"
+      },
+      {
+        "mode": "usa-Ripple",
+        "name": "Ripple",
+        "gradient": "radial-gradient(circle, #FFFFFF 20%, #BF0A30 50%, #002868)"
+      },
+      {
+        "mode": "usa-Lightning",
+        "name": "Lightning",
+        "gradient": "linear-gradient(180deg, #002868, #FFFFFF 50%, #002868)"
+      },
+      {
+        "mode": "usa-Radar",
+        "name": "Radar",
+        "gradient": "conic-gradient(#BF0A30, transparent, #002868, transparent, #BF0A30)"
+      },
+      {
+        "mode": "usa-Confetti",
+        "name": "Confetti",
+        "gradient": "linear-gradient(135deg, #BF0A30 33%, #FFFFFF 33% 66%, #002868 66%)"
+      },
+      {
+        "mode": "usa-Snake",
+        "name": "Snake",
+        "gradient": "linear-gradient(90deg, #BF0A30, #002868, #FFFFFF)"
+      },
+      {
+        "mode": "usa-Heartbeat",
+        "name": "Heartbeat",
+        "gradient": "radial-gradient(circle, #BF0A30 40%, #002868)"
+      },
+      {
+        "mode": "usa-Matrix",
+        "name": "Matrix",
+        "gradient": "linear-gradient(180deg, #002868, #FFFFFF, #002868)"
+      },
+      {
+        "mode": "usa-Weave",
+        "name": "Weave",
+        "gradient": "linear-gradient(45deg, #BF0A30 25%, #FFFFFF 25% 50%, #002868 50% 75%, #FFFFFF 75%)"
+      },
+      {
+        "mode": "usa-Beacon",
+        "name": "Beacon",
+        "gradient": "radial-gradient(circle at 50% 50%, #FFFFFF 10%, #BF0A30 30%, #002868)"
+      },
+      {
+        "mode": "usa-Curtain",
+        "name": "Curtain",
+        "gradient": "linear-gradient(90deg, #002868, #BF0A30, #FFFFFF, #BF0A30, #002868)"
+      },
+      {
+        "mode": "usa-Bloom",
+        "name": "Bloom",
+        "gradient": "radial-gradient(circle, #BF0A30, #FFFFFF 50%, #002868)"
+      },
+      {
+        "mode": "usa-Zigzag",
+        "name": "Zigzag",
+        "gradient": "linear-gradient(135deg, #BF0A30, #FFFFFF, #002868, #FFFFFF, #BF0A30)"
+      },
+      {
+        "mode": "usa-Comet",
+        "name": "Comet",
+        "gradient": "linear-gradient(225deg, #FFFFFF, #BF0A30, #002868)"
+      },
+      {
+        "mode": "usa-Plasma",
+        "name": "Plasma",
+        "gradient": "radial-gradient(ellipse, #BF0A30, #FFFFFF, #002868)"
+      },
+      {
+        "mode": "usa-Flag Wave",
+        "name": "Flag Wave",
+        "gradient": "linear-gradient(180deg, #BF0A30, #FFFFFF, #BF0A30, #002868)"
+      },
+      {
+        "mode": "usa-Flag Scroll",
+        "name": "Flag Scroll",
+        "gradient": "linear-gradient(90deg, #002868 30%, #BF0A30 30% 65%, #FFFFFF 65%)"
+      },
+      {
+        "mode": "usa-Flag Reveal",
+        "name": "Flag Reveal",
+        "gradient": "linear-gradient(90deg, transparent, #BF0A30, #FFFFFF, #002868)"
+      },
+      {
+        "mode": "usa-Flag Pulse",
+        "name": "Flag Pulse",
+        "gradient": "radial-gradient(circle, #FFFFFF 20%, #BF0A30 50%, #002868)"
+      },
+      {
+        "mode": "usa-Bars Scroll",
+        "name": "Bars Scroll",
+        "gradient": "linear-gradient(180deg, #BF0A30, #FFFFFF, #002868, #FFFFFF, #BF0A30)"
+      },
+      {
+        "mode": "usa-Column March",
+        "name": "Column March",
+        "gradient": "linear-gradient(90deg, #BF0A30, #FFFFFF, #002868, #FFFFFF, #BF0A30)"
+      },
+      {
+        "mode": "usa-Alternator",
+        "name": "Alternator",
+        "gradient": "linear-gradient(90deg, #BF0A30 33%, #002868 66%, #FFFFFF)"
+      },
+      {
+        "mode": "usa-Spotlight",
+        "name": "Spotlight",
+        "gradient": "radial-gradient(circle, #FFFFFF, #BF0A30 60%, #002868)"
+      },
+      {
+        "mode": "usa-Blink Grid",
+        "name": "Blink Grid",
+        "gradient": "linear-gradient(135deg, #BF0A30 33%, #FFFFFF 33% 66%, #002868 66%)"
+      },
+      {
+        "mode": "usa-Waterfall",
+        "name": "Waterfall",
+        "gradient": "linear-gradient(180deg, #FFFFFF, #BF0A30, #002868)"
+      },
+      {
+        "mode": "usa-Disco USA",
+        "name": "Disco USA",
+        "gradient": "conic-gradient(#BF0A30 33%, #FFFFFF 33% 66%, #002868 66%)"
+      },
+      {
+        "mode": "usa-Expanding Rings",
+        "name": "Expanding Rings",
+        "gradient": "radial-gradient(circle, #BF0A30, #FFFFFF, #002868, #BF0A30)"
+      },
+      {
+        "mode": "usa-Pendulum",
+        "name": "Pendulum",
+        "gradient": "linear-gradient(90deg, #BF0A30, #FFFFFF, #002868)"
+      },
+      {
+        "mode": "usa-Ticker",
+        "name": "Ticker",
+        "gradient": "linear-gradient(90deg, #BF0A30 25%, #FFFFFF 50%, #002868 75%)"
+      },
+      {
+        "mode": "usa-Crossfade",
+        "name": "Crossfade",
+        "gradient": "linear-gradient(180deg, #BF0A30, #002868)"
+      },
+      {
+        "mode": "usa-Tri Flash",
+        "name": "Tri Flash",
+        "gradient": "linear-gradient(90deg, #BF0A30, #FFFFFF, #002868)"
+      },
+      {
+        "mode": "usa-Chaser",
+        "name": "Chaser",
+        "gradient": "linear-gradient(90deg, #FFFFFF 10%, #BF0A30 40%, #002868)"
+      },
+      {
+        "mode": "usa-Rain",
+        "name": "Rain",
+        "gradient": "linear-gradient(180deg, #002868, #FFFFFF 50%, #BF0A30)"
+      },
+      {
+        "mode": "usa-Scan Line",
+        "name": "Scan Line",
+        "gradient": "linear-gradient(180deg, #FFFFFF 5%, #BF0A30 50%, #002868)"
+      },
+      {
+        "mode": "usa-Bounce Ball",
+        "name": "Bounce Ball",
+        "gradient": "radial-gradient(circle at 50% 80%, #FFFFFF 10%, #BF0A30 30%, #002868)"
+      },
+      {
+        "mode": "usa-Flag Breathe",
+        "name": "Flag Breathe",
+        "gradient": "linear-gradient(180deg, #002868 40%, #BF0A30 60%, #FFFFFF)"
+      },
+      {
+        "mode": "usa-Flag Twinkle",
+        "name": "Flag Twinkle",
+        "gradient": "linear-gradient(180deg, #002868 40%, #BF0A30 60%, #FFFFFF)"
+      },
+      {
+        "mode": "usa-Flag Build",
+        "name": "Flag Build",
+        "gradient": "linear-gradient(0deg, #BF0A30, #FFFFFF, #002868)"
+      },
+      {
+        "mode": "usa-Salute",
+        "name": "Salute",
+        "gradient": "linear-gradient(90deg, #002868 33%, #FFFFFF 33% 66%, #BF0A30 66%)"
+      },
+      {
+        "mode": "usa-Dual Sweep",
+        "name": "Dual Sweep",
+        "gradient": "linear-gradient(90deg, #BF0A30, #FFFFFF, #002868, #FFFFFF, #BF0A30)"
+      },
+      {
+        "mode": "usa-Sparklers",
+        "name": "Sparklers",
+        "gradient": "radial-gradient(circle, #FFFFFF 5%, #BF0A30 30%, #002868)"
+      },
+      {
+        "mode": "usa-Ripple Out",
+        "name": "Ripple Out",
+        "gradient": "radial-gradient(circle, #FFFFFF, #BF0A30 40%, #002868)"
+      },
+      {
+        "mode": "usa-Ladder",
+        "name": "Ladder",
+        "gradient": "linear-gradient(180deg, #BF0A30 33%, #FFFFFF 33% 66%, #002868 66%)"
+      },
+      {
+        "mode": "usa-Split Flash",
+        "name": "Split Flash",
+        "gradient": "linear-gradient(90deg, #BF0A30 50%, #002868 50%)"
+      },
+      {
+        "mode": "usa-Wave Rows",
+        "name": "Wave Rows",
+        "gradient": "linear-gradient(180deg, #BF0A30, #FFFFFF, #002868)"
+      },
+      {
+        "mode": "usa-Starburst",
+        "name": "Starburst",
+        "gradient": "conic-gradient(#BF0A30, #FFFFFF, #002868, #FFFFFF, #BF0A30, #FFFFFF, #002868, #FFFFFF)"
+      }
+    ]
+  }
+]

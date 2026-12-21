@@ -1,0 +1,8 @@
+{
+  "id": "grace",
+  "label": "Grace",
+  "showWhen": {
+    "topology": "rings"
+  },
+  "view": "view/index.html"
+}

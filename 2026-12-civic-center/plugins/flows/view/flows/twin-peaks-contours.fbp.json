@@ -1,0 +1,209 @@
+{
+  "name": "twin-peaks-contours",
+  "context": "wavegrid-flow",
+  "title": "Twin Peaks Contours",
+  "about": "Topographic bands climb the painted hills; hue follows height.",
+  "nodes": [
+    {
+      "name": "terrain",
+      "type": "terrain:terraform",
+      "props": [
+        {
+          "name": "edits",
+          "value": [
+            {
+              "op": "raise",
+              "x": 0.3,
+              "z": 0.45,
+              "radius": 0.45,
+              "strength": 0.55
+            },
+            {
+              "op": "raise",
+              "x": 0.72,
+              "z": 0.55,
+              "radius": 0.4,
+              "strength": 0.5
+            },
+            {
+              "op": "lower",
+              "x": 0.5,
+              "z": 0.5,
+              "radius": 0.12,
+              "strength": 0.15
+            },
+            {
+              "op": "smooth",
+              "x": 0.5,
+              "z": 0.5,
+              "radius": 0.6,
+              "strength": 0.5
+            }
+          ]
+        }
+      ],
+      "meta": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "name": "height",
+      "type": "terrain:depth",
+      "props": [
+        {
+          "name": "gain",
+          "value": 1.4
+        }
+      ],
+      "meta": {
+        "x": 0,
+        "y": 120
+      }
+    },
+    {
+      "name": "clock",
+      "type": "in:time",
+      "props": [
+        {
+          "name": "speed",
+          "value": 0.12
+        }
+      ],
+      "meta": {
+        "x": 0,
+        "y": 240
+      }
+    },
+    {
+      "name": "bands",
+      "type": "terrain:contour",
+      "props": [
+        {
+          "name": "bands",
+          "value": 5
+        },
+        {
+          "name": "width",
+          "value": 0.35
+        }
+      ],
+      "meta": {
+        "x": 240,
+        "y": 180
+      }
+    },
+    {
+      "name": "hue",
+      "type": "math:mix",
+      "props": [
+        {
+          "name": "a",
+          "value": 28
+        },
+        {
+          "name": "b",
+          "value": 285
+        }
+      ],
+      "meta": {
+        "x": 240,
+        "y": 60
+      }
+    },
+    {
+      "name": "glow",
+      "type": "math:mix",
+      "props": [
+        {
+          "name": "a",
+          "value": 12
+        },
+        {
+          "name": "b",
+          "value": 100
+        }
+      ],
+      "meta": {
+        "x": 480,
+        "y": 180
+      }
+    },
+    {
+      "name": "out",
+      "type": "core:graphOutput",
+      "props": [
+        {
+          "name": "s",
+          "value": 90
+        }
+      ],
+      "meta": {
+        "x": 720,
+        "y": 120
+      }
+    }
+  ],
+  "edges": [
+    {
+      "src": {
+        "node": "height",
+        "port": "value"
+      },
+      "dst": {
+        "node": "bands",
+        "port": "in"
+      }
+    },
+    {
+      "src": {
+        "node": "clock",
+        "port": "value"
+      },
+      "dst": {
+        "node": "bands",
+        "port": "shift"
+      }
+    },
+    {
+      "src": {
+        "node": "height",
+        "port": "value"
+      },
+      "dst": {
+        "node": "hue",
+        "port": "t"
+      }
+    },
+    {
+      "src": {
+        "node": "bands",
+        "port": "value"
+      },
+      "dst": {
+        "node": "glow",
+        "port": "t"
+      }
+    },
+    {
+      "src": {
+        "node": "hue",
+        "port": "value"
+      },
+      "dst": {
+        "node": "out",
+        "port": "h"
+      }
+    },
+    {
+      "src": {
+        "node": "glow",
+        "port": "value"
+      },
+      "dst": {
+        "node": "out",
+        "port": "b"
+      }
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "label": "Pride — Static",
+    "tiles": [
+      {
+        "mode": "pride-s-Rainbow",
+        "name": "Rainbow",
+        "gradient": "linear-gradient(180deg, #e40303, #ff8c00, #ffed00, #008026, #004dff, #750787)"
+      },
+      {
+        "mode": "pride-s-Columns",
+        "name": "Columns",
+        "gradient": "linear-gradient(90deg, #e40303, #ff8c00, #ffed00, #008026, #004dff, #750787)"
+      },
+      {
+        "mode": "pride-s-ROYGBIV",
+        "name": "ROYGBIV",
+        "gradient": "linear-gradient(90deg, #e40303, #ff8c00, #ffed00, #008026, #0047ff, #4b0082, #750787)"
+      },
+      {
+        "mode": "pride-s-Mirror",
+        "name": "Mirror",
+        "gradient": "linear-gradient(90deg, #750787, #004dff, #008026, #ffed00, #008026, #004dff, #750787)"
+      },
+      {
+        "mode": "pride-s-Double",
+        "name": "Double",
+        "gradient": "linear-gradient(180deg, #e40303, #008026, #750787, #e40303, #008026, #750787)"
+      },
+      {
+        "mode": "pride-s-Gradient",
+        "name": "Gradient",
+        "gradient": "linear-gradient(90deg, #e40303, #ff8c00, #ffed00, #008026, #004dff, #750787)"
+      },
+      {
+        "mode": "pride-s-Diagonal",
+        "name": "Diagonal",
+        "gradient": "linear-gradient(135deg, #e40303, #ff8c00, #ffed00, #008026, #004dff, #750787)"
+      },
+      {
+        "mode": "pride-s-Solid Red",
+        "name": "Solid Red",
+        "gradient": "linear-gradient(135deg, #e40303, #cc0000)"
+      },
+      {
+        "mode": "pride-s-Solid Gold",
+        "name": "Solid Gold",
+        "gradient": "linear-gradient(135deg, #ffed00, #ccb800)"
+      },
+      {
+        "mode": "pride-s-Solid Purple",
+        "name": "Solid Purple",
+        "gradient": "linear-gradient(135deg, #750787, #5a0566)"
+      }
+    ]
+  },
+  {
+    "label": "Pride — Animated",
+    "tiles": [
+      {
+        "mode": "pride-Rainbow",
+        "name": "Rainbow",
+        "gradient": "linear-gradient(90deg, #e33, #ee0, #3a5, #35e, #e33)"
+      },
+      {
+        "mode": "pride-Flow",
+        "name": "Flow",
+        "gradient": "linear-gradient(180deg, #e40303 0%, #ff8c00 20%, #ffed00 40%, #008026 60%, #004dff 80%, #750787 100%)"
+      },
+      {
+        "mode": "pride-Breathe",
+        "name": "Breathe",
+        "gradient": "radial-gradient(circle, #ff8c00, #e40303, #750787)"
+      },
+      {
+        "mode": "pride-Rotate",
+        "name": "Rotate",
+        "gradient": "linear-gradient(90deg, #e40303, #ffed00, #008026, #004dff, #750787, #e40303)"
+      },
+      {
+        "mode": "pride-Ring",
+        "name": "Ring",
+        "gradient": "conic-gradient(#e40303, #ff8c00, #ffed00, #008026, #004dff, #750787, #e40303)"
+      },
+      {
+        "mode": "pride-Wave",
+        "name": "Wave",
+        "gradient": "linear-gradient(135deg, #e40303 0%, #008026 50%, #750787 100%)"
+      }
+    ]
+  },
+  {
+    "label": "Trans",
+    "tiles": [
+      {
+        "mode": "trans-Flag",
+        "name": "Flag",
+        "gradient": "linear-gradient(180deg, #5BCEFA, #F5A9B8, #FFFFFF, #F5A9B8, #5BCEFA)"
+      },
+      {
+        "mode": "trans-Columns",
+        "name": "Columns",
+        "gradient": "linear-gradient(90deg, #5BCEFA, #F5A9B8, #FFFFFF, #F5A9B8, #5BCEFA)"
+      },
+      {
+        "mode": "trans-Flow",
+        "name": "Flow",
+        "gradient": "linear-gradient(180deg, #5BCEFA, #F5A9B8, #FFFFFF, #F5A9B8, #5BCEFA)"
+      },
+      {
+        "mode": "trans-Rotate",
+        "name": "Rotate",
+        "gradient": "linear-gradient(90deg, #5BCEFA, #F5A9B8, #FFFFFF, #F5A9B8, #5BCEFA)"
+      },
+      {
+        "mode": "trans-Breathe",
+        "name": "Breathe",
+        "gradient": "radial-gradient(circle, #FFFFFF, #F5A9B8, #5BCEFA)"
+      }
+    ]
+  },
+  {
+    "label": "Lesbian — Static",
+    "tiles": [
+      {
+        "mode": "lesbian-s-Flag",
+        "name": "Flag",
+        "gradient": "linear-gradient(180deg, #D52D00, #EF7627, #FFFFFF, #D162A4, #A30262)"
+      },
+      {
+        "mode": "lesbian-s-Columns",
+        "name": "Columns",
+        "gradient": "linear-gradient(90deg, #D52D00, #EF7627, #FFFFFF, #D162A4, #A30262)"
+      },
+      {
+        "mode": "lesbian-s-Diagonal",
+        "name": "Diagonal",
+        "gradient": "linear-gradient(135deg, #D52D00, #EF7627, #FFFFFF, #D162A4, #A30262)"
+      }
+    ]
+  },
+  {
+    "label": "Lesbian — Animated",
+    "tiles": [
+      {
+        "mode": "lesbian-Flow",
+        "name": "Flow",
+        "gradient": "linear-gradient(180deg, #D52D00, #EF7627, #FFFFFF, #D162A4, #A30262)"
+      },
+      {
+        "mode": "lesbian-Rotate",
+        "name": "Rotate",
+        "gradient": "linear-gradient(90deg, #D52D00, #EF7627, #FFFFFF, #D162A4, #A30262)"
+      },
+      {
+        "mode": "lesbian-Ring",
+        "name": "Ring",
+        "gradient": "conic-gradient(#D52D00, #EF7627, #FFFFFF, #D162A4, #A30262, #D52D00)"
+      },
+      {
+        "mode": "lesbian-Breathe",
+        "name": "Breathe",
+        "gradient": "radial-gradient(circle, #FFFFFF, #D162A4, #D52D00)"
+      },
+      {
+        "mode": "lesbian-Wave",
+        "name": "Wave",
+        "gradient": "linear-gradient(135deg, #D52D00, #FFFFFF, #A30262)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "id": "usa",
+  "label": "USA",
+  "showWhen": "always",
+  "view": "view/index.html"
+}

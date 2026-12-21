@@ -1,0 +1,807 @@
+{
+  "description": "Historical civic-center installation (49 fixtures).",
+  "wavegrid": "project",
+  "version": 1,
+  "name": "2026-06-civic-center-standalone-pair",
+  "config": {
+    "layout": {
+      "kind": "fixtures",
+      "id": "grid-7x7",
+      "name": "7×7 grid (49)",
+      "topology": "grid",
+      "fixtures": [
+        {
+          "x": -3,
+          "y": -3,
+          "row": 0,
+          "col": 0,
+          "label": "0:0",
+          "ring": 4
+        },
+        {
+          "x": -2,
+          "y": -3,
+          "row": 0,
+          "col": 1,
+          "label": "0:1",
+          "ring": 4
+        },
+        {
+          "x": -1,
+          "y": -3,
+          "row": 0,
+          "col": 2,
+          "label": "0:2",
+          "ring": 3
+        },
+        {
+          "x": 0,
+          "y": -3,
+          "row": 0,
+          "col": 3,
+          "label": "0:3",
+          "ring": 3
+        },
+        {
+          "x": 1,
+          "y": -3,
+          "row": 0,
+          "col": 4,
+          "label": "0:4",
+          "ring": 3
+        },
+        {
+          "x": 2,
+          "y": -3,
+          "row": 0,
+          "col": 5,
+          "label": "0:5",
+          "ring": 4
+        },
+        {
+          "x": 3,
+          "y": -3,
+          "row": 0,
+          "col": 6,
+          "label": "0:6",
+          "ring": 4
+        },
+        {
+          "x": -3,
+          "y": -2,
+          "row": 1,
+          "col": 0,
+          "label": "1:0",
+          "ring": 4
+        },
+        {
+          "x": -2,
+          "y": -2,
+          "row": 1,
+          "col": 1,
+          "label": "1:1",
+          "ring": 3
+        },
+        {
+          "x": -1,
+          "y": -2,
+          "row": 1,
+          "col": 2,
+          "label": "1:2",
+          "ring": 2
+        },
+        {
+          "x": 0,
+          "y": -2,
+          "row": 1,
+          "col": 3,
+          "label": "1:3",
+          "ring": 2
+        },
+        {
+          "x": 1,
+          "y": -2,
+          "row": 1,
+          "col": 4,
+          "label": "1:4",
+          "ring": 2
+        },
+        {
+          "x": 2,
+          "y": -2,
+          "row": 1,
+          "col": 5,
+          "label": "1:5",
+          "ring": 3
+        },
+        {
+          "x": 3,
+          "y": -2,
+          "row": 1,
+          "col": 6,
+          "label": "1:6",
+          "ring": 4
+        },
+        {
+          "x": -3,
+          "y": -1,
+          "row": 2,
+          "col": 0,
+          "label": "2:0",
+          "ring": 3
+        },
+        {
+          "x": -2,
+          "y": -1,
+          "row": 2,
+          "col": 1,
+          "label": "2:1",
+          "ring": 2
+        },
+        {
+          "x": -1,
+          "y": -1,
+          "row": 2,
+          "col": 2,
+          "label": "2:2",
+          "ring": 1
+        },
+        {
+          "x": 0,
+          "y": -1,
+          "row": 2,
+          "col": 3,
+          "label": "2:3",
+          "ring": 1
+        },
+        {
+          "x": 1,
+          "y": -1,
+          "row": 2,
+          "col": 4,
+          "label": "2:4",
+          "ring": 1
+        },
+        {
+          "x": 2,
+          "y": -1,
+          "row": 2,
+          "col": 5,
+          "label": "2:5",
+          "ring": 2
+        },
+        {
+          "x": 3,
+          "y": -1,
+          "row": 2,
+          "col": 6,
+          "label": "2:6",
+          "ring": 3
+        },
+        {
+          "x": -3,
+          "y": 0,
+          "row": 3,
+          "col": 0,
+          "label": "3:0",
+          "ring": 3
+        },
+        {
+          "x": -2,
+          "y": 0,
+          "row": 3,
+          "col": 1,
+          "label": "3:1",
+          "ring": 2
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "row": 3,
+          "col": 2,
+          "label": "3:2",
+          "ring": 1
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "row": 3,
+          "col": 3,
+          "label": "3:3",
+          "ring": 0
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "row": 3,
+          "col": 4,
+          "label": "3:4",
+          "ring": 1
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "row": 3,
+          "col": 5,
+          "label": "3:5",
+          "ring": 2
+        },
+        {
+          "x": 3,
+          "y": 0,
+          "row": 3,
+          "col": 6,
+          "label": "3:6",
+          "ring": 3
+        },
+        {
+          "x": -3,
+          "y": 1,
+          "row": 4,
+          "col": 0,
+          "label": "4:0",
+          "ring": 3
+        },
+        {
+          "x": -2,
+          "y": 1,
+          "row": 4,
+          "col": 1,
+          "label": "4:1",
+          "ring": 2
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "row": 4,
+          "col": 2,
+          "label": "4:2",
+          "ring": 1
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "row": 4,
+          "col": 3,
+          "label": "4:3",
+          "ring": 1
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "row": 4,
+          "col": 4,
+          "label": "4:4",
+          "ring": 1
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "row": 4,
+          "col": 5,
+          "label": "4:5",
+          "ring": 2
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "row": 4,
+          "col": 6,
+          "label": "4:6",
+          "ring": 3
+        },
+        {
+          "x": -3,
+          "y": 2,
+          "row": 5,
+          "col": 0,
+          "label": "5:0",
+          "ring": 4
+        },
+        {
+          "x": -2,
+          "y": 2,
+          "row": 5,
+          "col": 1,
+          "label": "5:1",
+          "ring": 3
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "row": 5,
+          "col": 2,
+          "label": "5:2",
+          "ring": 2
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "row": 5,
+          "col": 3,
+          "label": "5:3",
+          "ring": 2
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "row": 5,
+          "col": 4,
+          "label": "5:4",
+          "ring": 2
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "row": 5,
+          "col": 5,
+          "label": "5:5",
+          "ring": 3
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "row": 5,
+          "col": 6,
+          "label": "5:6",
+          "ring": 4
+        },
+        {
+          "x": -3,
+          "y": 3,
+          "row": 6,
+          "col": 0,
+          "label": "6:0",
+          "ring": 4
+        },
+        {
+          "x": -2,
+          "y": 3,
+          "row": 6,
+          "col": 1,
+          "label": "6:1",
+          "ring": 4
+        },
+        {
+          "x": -1,
+          "y": 3,
+          "row": 6,
+          "col": 2,
+          "label": "6:2",
+          "ring": 3
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "row": 6,
+          "col": 3,
+          "label": "6:3",
+          "ring": 3
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "row": 6,
+          "col": 4,
+          "label": "6:4",
+          "ring": 3
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "row": 6,
+          "col": 5,
+          "label": "6:5",
+          "ring": 4
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "row": 6,
+          "col": 6,
+          "label": "6:6",
+          "ring": 4
+        }
+      ],
+      "perimeter": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13,
+        20,
+        27,
+        34,
+        41,
+        48,
+        47,
+        46,
+        45,
+        44,
+        43,
+        42,
+        35,
+        28,
+        21,
+        14,
+        7
+      ]
+    },
+    "mode": "distributed",
+    "server": {
+      "port": 3000
+    },
+    "activeLightMap": null,
+    "osc": {
+      "routing": {
+        "targets": {
+          "local-3x7": {
+            "type": "beyond",
+            "host": "127.0.0.1",
+            "port": 8000
+          },
+          "local-4x7": {
+            "type": "beyond",
+            "host": "127.0.0.1",
+            "port": 8000
+          }
+        },
+        "flushHz": 30,
+        "zoneBase": 0,
+        "cannons": [
+          {
+            "logical": 0,
+            "target": "local-3x7",
+            "projectorIndex": 0,
+            "label": "A1",
+            "fb4Serial": "PLACEHOLDER-FB4-02"
+          },
+          {
+            "logical": 1,
+            "target": "local-3x7",
+            "projectorIndex": 1,
+            "label": "A2",
+            "fb4Serial": "PLACEHOLDER-FB4-16"
+          },
+          {
+            "logical": 2,
+            "target": "local-3x7",
+            "projectorIndex": 2,
+            "label": "A3",
+            "fb4Serial": "PLACEHOLDER-FB4-38"
+          },
+          {
+            "logical": 3,
+            "target": "local-4x7",
+            "projectorIndex": 0,
+            "label": "A4",
+            "fb4Serial": "PLACEHOLDER-FB4-28"
+          },
+          {
+            "logical": 4,
+            "target": "local-4x7",
+            "projectorIndex": 1,
+            "label": "A5",
+            "fb4Serial": "PLACEHOLDER-FB4-19"
+          },
+          {
+            "logical": 5,
+            "target": "local-4x7",
+            "projectorIndex": 2,
+            "label": "A6",
+            "fb4Serial": "PLACEHOLDER-FB4-13"
+          },
+          {
+            "logical": 6,
+            "target": "local-4x7",
+            "projectorIndex": 3,
+            "label": "A7",
+            "fb4Serial": "PLACEHOLDER-FB4-18"
+          },
+          {
+            "logical": 7,
+            "target": "local-3x7",
+            "projectorIndex": 3,
+            "label": "B1",
+            "fb4Serial": "PLACEHOLDER-FB4-24"
+          },
+          {
+            "logical": 8,
+            "target": "local-3x7",
+            "projectorIndex": 4,
+            "label": "B2",
+            "fb4Serial": "PLACEHOLDER-FB4-51"
+          },
+          {
+            "logical": 9,
+            "target": "local-3x7",
+            "projectorIndex": 5,
+            "label": "B3",
+            "fb4Serial": "PLACEHOLDER-FB4-41"
+          },
+          {
+            "logical": 10,
+            "target": "local-4x7",
+            "projectorIndex": 4,
+            "label": "B4",
+            "fb4Serial": "PLACEHOLDER-FB4-15"
+          },
+          {
+            "logical": 11,
+            "target": "local-4x7",
+            "projectorIndex": 5,
+            "label": "B5",
+            "fb4Serial": "PLACEHOLDER-FB4-07"
+          },
+          {
+            "logical": 12,
+            "target": "local-4x7",
+            "projectorIndex": 6,
+            "label": "B6",
+            "fb4Serial": "PLACEHOLDER-FB4-09"
+          },
+          {
+            "logical": 13,
+            "target": "local-4x7",
+            "projectorIndex": 7,
+            "label": "B7",
+            "fb4Serial": "PLACEHOLDER-FB4-46"
+          },
+          {
+            "logical": 14,
+            "target": "local-3x7",
+            "projectorIndex": 6,
+            "label": "C1",
+            "fb4Serial": "PLACEHOLDER-FB4-04"
+          },
+          {
+            "logical": 15,
+            "target": "local-3x7",
+            "projectorIndex": 7,
+            "label": "C2",
+            "fb4Serial": "PLACEHOLDER-FB4-42"
+          },
+          {
+            "logical": 16,
+            "target": "local-3x7",
+            "projectorIndex": 8,
+            "label": "C3",
+            "fb4Serial": "PLACEHOLDER-FB4-53"
+          },
+          {
+            "logical": 17,
+            "target": "local-4x7",
+            "projectorIndex": 8,
+            "label": "C4",
+            "fb4Serial": "PLACEHOLDER-FB4-25"
+          },
+          {
+            "logical": 18,
+            "target": "local-4x7",
+            "projectorIndex": 9,
+            "label": "C5",
+            "fb4Serial": "PLACEHOLDER-FB4-34"
+          },
+          {
+            "logical": 19,
+            "target": "local-4x7",
+            "projectorIndex": 10,
+            "label": "C6",
+            "fb4Serial": "PLACEHOLDER-FB4-17"
+          },
+          {
+            "logical": 20,
+            "target": "local-4x7",
+            "projectorIndex": 11,
+            "label": "C7",
+            "fb4Serial": "PLACEHOLDER-FB4-40"
+          },
+          {
+            "logical": 21,
+            "target": "local-3x7",
+            "projectorIndex": 9,
+            "label": "D1",
+            "fb4Serial": "PLACEHOLDER-FB4-52"
+          },
+          {
+            "logical": 22,
+            "target": "local-3x7",
+            "projectorIndex": 10,
+            "label": "D2",
+            "fb4Serial": "PLACEHOLDER-FB4-44"
+          },
+          {
+            "logical": 23,
+            "target": "local-3x7",
+            "projectorIndex": 11,
+            "label": "D3",
+            "fb4Serial": "PLACEHOLDER-FB4-48"
+          },
+          {
+            "logical": 24,
+            "target": "local-4x7",
+            "projectorIndex": 12,
+            "label": "D4",
+            "fb4Serial": "PLACEHOLDER-FB4-31"
+          },
+          {
+            "logical": 25,
+            "target": "local-4x7",
+            "projectorIndex": 13,
+            "label": "D5",
+            "fb4Serial": "PLACEHOLDER-FB4-08"
+          },
+          {
+            "logical": 26,
+            "target": "local-4x7",
+            "projectorIndex": 14,
+            "label": "D6",
+            "fb4Serial": "PLACEHOLDER-FB4-12"
+          },
+          {
+            "logical": 27,
+            "target": "local-4x7",
+            "projectorIndex": 15,
+            "label": "D7",
+            "fb4Serial": "PLACEHOLDER-FB4-14"
+          },
+          {
+            "logical": 28,
+            "target": "local-3x7",
+            "projectorIndex": 12,
+            "label": "E1",
+            "fb4Serial": "PLACEHOLDER-FB4-10"
+          },
+          {
+            "logical": 29,
+            "target": "local-3x7",
+            "projectorIndex": 13,
+            "label": "E2",
+            "fb4Serial": "PLACEHOLDER-FB4-11"
+          },
+          {
+            "logical": 30,
+            "target": "local-3x7",
+            "projectorIndex": 14,
+            "label": "E3",
+            "fb4Serial": "PLACEHOLDER-FB4-35"
+          },
+          {
+            "logical": 31,
+            "target": "local-4x7",
+            "projectorIndex": 16,
+            "label": "E4",
+            "fb4Serial": "PLACEHOLDER-FB4-26"
+          },
+          {
+            "logical": 32,
+            "target": "local-4x7",
+            "projectorIndex": 17,
+            "label": "E5",
+            "fb4Serial": "PLACEHOLDER-FB4-36"
+          },
+          {
+            "logical": 33,
+            "target": "local-4x7",
+            "projectorIndex": 18,
+            "label": "E6",
+            "fb4Serial": "PLACEHOLDER-FB4-37"
+          },
+          {
+            "logical": 34,
+            "target": "local-4x7",
+            "projectorIndex": 19,
+            "label": "E7",
+            "fb4Serial": "PLACEHOLDER-FB4-50"
+          },
+          {
+            "logical": 35,
+            "target": "local-3x7",
+            "projectorIndex": 15,
+            "label": "F1",
+            "fb4Serial": "PLACEHOLDER-FB4-05"
+          },
+          {
+            "logical": 36,
+            "target": "local-3x7",
+            "projectorIndex": 16,
+            "label": "F2",
+            "fb4Serial": "PLACEHOLDER-FB4-32"
+          },
+          {
+            "logical": 37,
+            "target": "local-3x7",
+            "projectorIndex": 17,
+            "label": "F3",
+            "fb4Serial": "PLACEHOLDER-FB4-30"
+          },
+          {
+            "logical": 38,
+            "target": "local-4x7",
+            "projectorIndex": 20,
+            "label": "F4",
+            "fb4Serial": "PLACEHOLDER-FB4-43"
+          },
+          {
+            "logical": 39,
+            "target": "local-4x7",
+            "projectorIndex": 21,
+            "label": "F5",
+            "fb4Serial": "PLACEHOLDER-FB4-20"
+          },
+          {
+            "logical": 40,
+            "target": "local-4x7",
+            "projectorIndex": 22,
+            "label": "F6",
+            "fb4Serial": "PLACEHOLDER-FB4-06"
+          },
+          {
+            "logical": 41,
+            "target": "local-4x7",
+            "projectorIndex": 23,
+            "label": "F7",
+            "fb4Serial": "PLACEHOLDER-FB4-23"
+          },
+          {
+            "logical": 42,
+            "target": "local-3x7",
+            "projectorIndex": 18,
+            "label": "G1",
+            "fb4Serial": "PLACEHOLDER-FB4-22"
+          },
+          {
+            "logical": 43,
+            "target": "local-3x7",
+            "projectorIndex": 19,
+            "label": "G2",
+            "fb4Serial": "PLACEHOLDER-FB4-33"
+          },
+          {
+            "logical": 44,
+            "target": "local-3x7",
+            "projectorIndex": 20,
+            "label": "G3",
+            "fb4Serial": "PLACEHOLDER-FB4-49"
+          },
+          {
+            "logical": 45,
+            "target": "local-4x7",
+            "projectorIndex": 24,
+            "label": "G4",
+            "fb4Serial": "PLACEHOLDER-FB4-01"
+          },
+          {
+            "logical": 46,
+            "target": "local-4x7",
+            "projectorIndex": 25,
+            "label": "G5",
+            "fb4Serial": "PLACEHOLDER-FB4-21"
+          },
+          {
+            "logical": 47,
+            "target": "local-4x7",
+            "projectorIndex": 26,
+            "label": "G6",
+            "fb4Serial": "PLACEHOLDER-FB4-29"
+          },
+          {
+            "logical": 48,
+            "target": "local-4x7",
+            "projectorIndex": 27,
+            "label": "G7",
+            "fb4Serial": "PLACEHOLDER-FB4-27"
+          }
+        ]
+      }
+    }
+  },
+  "plugins": [
+    {
+      "path": "plugins/usa"
+    }
+  ]
+}

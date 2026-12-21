@@ -1,0 +1,548 @@
+{
+  "description": "Historical palace-of-fine-arts installation (32 fixtures).",
+  "wavegrid": "project",
+  "version": 1,
+  "name": "2026-11-palace-of-fine-arts",
+  "config": {
+    "layout": {
+      "kind": "fixtures",
+      "id": "interleaved-16x2",
+      "name": "16×2 interleaved (16 cannons + 16 projectors)",
+      "topology": "grid",
+      "fixtures": [
+        {
+          "x": -7.75,
+          "y": -0.5,
+          "row": 0,
+          "col": 0,
+          "label": "0:0",
+          "ring": 8
+        },
+        {
+          "x": -6.75,
+          "y": -0.5,
+          "row": 0,
+          "col": 1,
+          "label": "0:1",
+          "ring": 7
+        },
+        {
+          "x": -5.75,
+          "y": -0.5,
+          "row": 0,
+          "col": 2,
+          "label": "0:2",
+          "ring": 6
+        },
+        {
+          "x": -4.75,
+          "y": -0.5,
+          "row": 0,
+          "col": 3,
+          "label": "0:3",
+          "ring": 5
+        },
+        {
+          "x": -3.75,
+          "y": -0.5,
+          "row": 0,
+          "col": 4,
+          "label": "0:4",
+          "ring": 4
+        },
+        {
+          "x": -2.75,
+          "y": -0.5,
+          "row": 0,
+          "col": 5,
+          "label": "0:5",
+          "ring": 3
+        },
+        {
+          "x": -1.75,
+          "y": -0.5,
+          "row": 0,
+          "col": 6,
+          "label": "0:6",
+          "ring": 2
+        },
+        {
+          "x": -0.75,
+          "y": -0.5,
+          "row": 0,
+          "col": 7,
+          "label": "0:7",
+          "ring": 1
+        },
+        {
+          "x": 0.25,
+          "y": -0.5,
+          "row": 0,
+          "col": 8,
+          "label": "0:8",
+          "ring": 1
+        },
+        {
+          "x": 1.25,
+          "y": -0.5,
+          "row": 0,
+          "col": 9,
+          "label": "0:9",
+          "ring": 1
+        },
+        {
+          "x": 2.25,
+          "y": -0.5,
+          "row": 0,
+          "col": 10,
+          "label": "0:10",
+          "ring": 2
+        },
+        {
+          "x": 3.25,
+          "y": -0.5,
+          "row": 0,
+          "col": 11,
+          "label": "0:11",
+          "ring": 3
+        },
+        {
+          "x": 4.25,
+          "y": -0.5,
+          "row": 0,
+          "col": 12,
+          "label": "0:12",
+          "ring": 4
+        },
+        {
+          "x": 5.25,
+          "y": -0.5,
+          "row": 0,
+          "col": 13,
+          "label": "0:13",
+          "ring": 5
+        },
+        {
+          "x": 6.25,
+          "y": -0.5,
+          "row": 0,
+          "col": 14,
+          "label": "0:14",
+          "ring": 6
+        },
+        {
+          "x": 7.25,
+          "y": -0.5,
+          "row": 0,
+          "col": 15,
+          "label": "0:15",
+          "ring": 7
+        },
+        {
+          "x": -7.25,
+          "y": 0.5,
+          "row": 1,
+          "col": 0,
+          "label": "1:0",
+          "ring": 7,
+          "kind": "projector"
+        },
+        {
+          "x": -6.25,
+          "y": 0.5,
+          "row": 1,
+          "col": 1,
+          "label": "1:1",
+          "ring": 6,
+          "kind": "projector"
+        },
+        {
+          "x": -5.25,
+          "y": 0.5,
+          "row": 1,
+          "col": 2,
+          "label": "1:2",
+          "ring": 5,
+          "kind": "projector"
+        },
+        {
+          "x": -4.25,
+          "y": 0.5,
+          "row": 1,
+          "col": 3,
+          "label": "1:3",
+          "ring": 4,
+          "kind": "projector"
+        },
+        {
+          "x": -3.25,
+          "y": 0.5,
+          "row": 1,
+          "col": 4,
+          "label": "1:4",
+          "ring": 3,
+          "kind": "projector"
+        },
+        {
+          "x": -2.25,
+          "y": 0.5,
+          "row": 1,
+          "col": 5,
+          "label": "1:5",
+          "ring": 2,
+          "kind": "projector"
+        },
+        {
+          "x": -1.25,
+          "y": 0.5,
+          "row": 1,
+          "col": 6,
+          "label": "1:6",
+          "ring": 1,
+          "kind": "projector"
+        },
+        {
+          "x": -0.25,
+          "y": 0.5,
+          "row": 1,
+          "col": 7,
+          "label": "1:7",
+          "ring": 1,
+          "kind": "projector"
+        },
+        {
+          "x": 0.75,
+          "y": 0.5,
+          "row": 1,
+          "col": 8,
+          "label": "1:8",
+          "ring": 1,
+          "kind": "projector"
+        },
+        {
+          "x": 1.75,
+          "y": 0.5,
+          "row": 1,
+          "col": 9,
+          "label": "1:9",
+          "ring": 2,
+          "kind": "projector"
+        },
+        {
+          "x": 2.75,
+          "y": 0.5,
+          "row": 1,
+          "col": 10,
+          "label": "1:10",
+          "ring": 3,
+          "kind": "projector"
+        },
+        {
+          "x": 3.75,
+          "y": 0.5,
+          "row": 1,
+          "col": 11,
+          "label": "1:11",
+          "ring": 4,
+          "kind": "projector"
+        },
+        {
+          "x": 4.75,
+          "y": 0.5,
+          "row": 1,
+          "col": 12,
+          "label": "1:12",
+          "ring": 5,
+          "kind": "projector"
+        },
+        {
+          "x": 5.75,
+          "y": 0.5,
+          "row": 1,
+          "col": 13,
+          "label": "1:13",
+          "ring": 6,
+          "kind": "projector"
+        },
+        {
+          "x": 6.75,
+          "y": 0.5,
+          "row": 1,
+          "col": 14,
+          "label": "1:14",
+          "ring": 7,
+          "kind": "projector"
+        },
+        {
+          "x": 7.75,
+          "y": 0.5,
+          "row": 1,
+          "col": 15,
+          "label": "1:15",
+          "ring": 8,
+          "kind": "projector"
+        }
+      ],
+      "perimeter": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        31,
+        30,
+        29,
+        28,
+        27,
+        26,
+        25,
+        24,
+        23,
+        22,
+        21,
+        20,
+        19,
+        18,
+        17,
+        16
+      ]
+    },
+    "mode": "simple",
+    "activeLightMap": null,
+    "osc": {
+      "routing": {
+        "targets": {
+          "pc1": {
+            "type": "beyond",
+            "host": "127.0.0.1",
+            "port": 8000
+          }
+        },
+        "flushHz": 30,
+        "zoneBase": 0,
+        "cannons": [
+          {
+            "logical": 0,
+            "target": "pc1",
+            "kind": "cannon",
+            "label": "C1"
+          },
+          {
+            "logical": 1,
+            "target": "pc1",
+            "kind": "cannon",
+            "label": "C2"
+          },
+          {
+            "logical": 2,
+            "target": "pc1",
+            "kind": "cannon",
+            "label": "C3"
+          },
+          {
+            "logical": 3,
+            "target": "pc1",
+            "kind": "cannon",
+            "label": "C4"
+          },
+          {
+            "logical": 4,
+            "target": "pc1",
+            "kind": "cannon",
+            "label": "C5"
+          },
+          {
+            "logical": 5,
+            "target": "pc1",
+            "kind": "cannon",
+            "label": "C6"
+          },
+          {
+            "logical": 6,
+            "target": "pc1",
+            "kind": "cannon",
+            "label": "C7"
+          },
+          {
+            "logical": 7,
+            "target": "pc1",
+            "kind": "cannon",
+            "label": "C8"
+          },
+          {
+            "logical": 8,
+            "target": "pc1",
+            "kind": "cannon",
+            "label": "C9"
+          },
+          {
+            "logical": 9,
+            "target": "pc1",
+            "kind": "cannon",
+            "label": "C10"
+          },
+          {
+            "logical": 10,
+            "target": "pc1",
+            "kind": "cannon",
+            "label": "C11"
+          },
+          {
+            "logical": 11,
+            "target": "pc1",
+            "kind": "cannon",
+            "label": "C12"
+          },
+          {
+            "logical": 12,
+            "target": "pc1",
+            "kind": "cannon",
+            "label": "C13"
+          },
+          {
+            "logical": 13,
+            "target": "pc1",
+            "kind": "cannon",
+            "label": "C14"
+          },
+          {
+            "logical": 14,
+            "target": "pc1",
+            "kind": "cannon",
+            "label": "C15"
+          },
+          {
+            "logical": 15,
+            "target": "pc1",
+            "kind": "cannon",
+            "label": "C16"
+          },
+          {
+            "logical": 16,
+            "target": "pc1",
+            "kind": "projector",
+            "label": "P1",
+            "fb4Serial": "XE MODEL-Z-1"
+          },
+          {
+            "logical": 17,
+            "target": "pc1",
+            "kind": "projector",
+            "label": "P2",
+            "fb4Serial": "XE MODEL-Z-2"
+          },
+          {
+            "logical": 18,
+            "target": "pc1",
+            "kind": "projector",
+            "label": "P3",
+            "fb4Serial": "XE MODEL-Z-3"
+          },
+          {
+            "logical": 19,
+            "target": "pc1",
+            "kind": "projector",
+            "label": "P4",
+            "fb4Serial": "XE MODEL-Z-4"
+          },
+          {
+            "logical": 20,
+            "target": "pc1",
+            "kind": "projector",
+            "label": "P5",
+            "fb4Serial": "XE MODEL-Z-5"
+          },
+          {
+            "logical": 21,
+            "target": "pc1",
+            "kind": "projector",
+            "label": "P6",
+            "fb4Serial": "XE MODEL-Z-6"
+          },
+          {
+            "logical": 22,
+            "target": "pc1",
+            "kind": "projector",
+            "label": "P7",
+            "fb4Serial": "XE MODEL-Z-7"
+          },
+          {
+            "logical": 23,
+            "target": "pc1",
+            "kind": "projector",
+            "label": "P8",
+            "fb4Serial": "XE MODEL-Z-8"
+          },
+          {
+            "logical": 24,
+            "target": "pc1",
+            "kind": "projector",
+            "label": "P9",
+            "fb4Serial": "XE MODEL-Z-9"
+          },
+          {
+            "logical": 25,
+            "target": "pc1",
+            "kind": "projector",
+            "label": "P10",
+            "fb4Serial": "XE MODEL-Z-10"
+          },
+          {
+            "logical": 26,
+            "target": "pc1",
+            "kind": "projector",
+            "label": "P11",
+            "fb4Serial": "XE MODEL-Z-11"
+          },
+          {
+            "logical": 27,
+            "target": "pc1",
+            "kind": "projector",
+            "label": "P12",
+            "fb4Serial": "XE MODEL-Z-12"
+          },
+          {
+            "logical": 28,
+            "target": "pc1",
+            "kind": "projector",
+            "label": "P13",
+            "fb4Serial": "XE MODEL-Z-13"
+          },
+          {
+            "logical": 29,
+            "target": "pc1",
+            "kind": "projector",
+            "label": "P14",
+            "fb4Serial": "XE MODEL-Z-14"
+          },
+          {
+            "logical": 30,
+            "target": "pc1",
+            "kind": "projector",
+            "label": "P15",
+            "fb4Serial": "XE MODEL-Z-15"
+          },
+          {
+            "logical": 31,
+            "target": "pc1",
+            "kind": "projector",
+            "label": "P16",
+            "fb4Serial": "XE MODEL-Z-16"
+          }
+        ]
+      }
+    }
+  },
+  "plugins": [{ "path": "plugins/palace" }]
+}

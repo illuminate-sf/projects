@@ -1,0 +1,10 @@
+[
+  { "h": 0, "s": 100, "label": "Red" },
+  { "h": 30, "s": 100, "label": "Orange" },
+  { "h": 55, "s": 100, "label": "Yellow" },
+  { "h": 120, "s": 100, "label": "Green" },
+  { "h": 180, "s": 100, "label": "Cyan" },
+  { "h": 225, "s": 100, "label": "Blue" },
+  { "h": 280, "s": 100, "label": "Purple" },
+  { "h": 0, "s": 0, "label": "White" }
+]

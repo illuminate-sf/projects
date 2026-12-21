@@ -1,0 +1,282 @@
+{
+  "wavegrid": "project",
+  "version": 1,
+  "name": "2026-12-civic-center-draft-2x3",
+  "description": "Historical civic-center installation (30 fixtures).",
+  "config": {
+    "layout": {
+      "kind": "fixtures",
+      "id": "civic-center",
+      "name": "Civic Center (5 frames × 6)",
+      "topology": "grid",
+      "fixtures": [
+        {
+          "x": -10.5,
+          "y": -1,
+          "row": 0,
+          "col": 0,
+          "label": "F1-1",
+          "ring": 11
+        },
+        {
+          "x": -9.5,
+          "y": -1,
+          "row": 0,
+          "col": 1,
+          "label": "F1-2",
+          "ring": 10
+        },
+        {
+          "x": -5.5,
+          "y": -1,
+          "row": 0,
+          "col": 2,
+          "label": "F2-1",
+          "ring": 6
+        },
+        {
+          "x": -4.5,
+          "y": -1,
+          "row": 0,
+          "col": 3,
+          "label": "F2-2",
+          "ring": 5
+        },
+        {
+          "x": -0.5,
+          "y": -1,
+          "row": 0,
+          "col": 4,
+          "label": "F3-1",
+          "ring": 1
+        },
+        {
+          "x": 0.5,
+          "y": -1,
+          "row": 0,
+          "col": 5,
+          "label": "F3-2",
+          "ring": 1
+        },
+        {
+          "x": 4.5,
+          "y": -1,
+          "row": 0,
+          "col": 6,
+          "label": "F4-1",
+          "ring": 5
+        },
+        {
+          "x": 5.5,
+          "y": -1,
+          "row": 0,
+          "col": 7,
+          "label": "F4-2",
+          "ring": 6
+        },
+        {
+          "x": 9.5,
+          "y": -1,
+          "row": 0,
+          "col": 8,
+          "label": "F5-1",
+          "ring": 10
+        },
+        {
+          "x": 10.5,
+          "y": -1,
+          "row": 0,
+          "col": 9,
+          "label": "F5-2",
+          "ring": 11
+        },
+        {
+          "x": -10.5,
+          "y": 0,
+          "row": 1,
+          "col": 0,
+          "label": "F1-3",
+          "ring": 11
+        },
+        {
+          "x": -9.5,
+          "y": 0,
+          "row": 1,
+          "col": 1,
+          "label": "F1-4",
+          "ring": 10
+        },
+        {
+          "x": -5.5,
+          "y": 0,
+          "row": 1,
+          "col": 2,
+          "label": "F2-3",
+          "ring": 6
+        },
+        {
+          "x": -4.5,
+          "y": 0,
+          "row": 1,
+          "col": 3,
+          "label": "F2-4",
+          "ring": 5
+        },
+        {
+          "x": -0.5,
+          "y": 0,
+          "row": 1,
+          "col": 4,
+          "label": "F3-3",
+          "ring": 1
+        },
+        {
+          "x": 0.5,
+          "y": 0,
+          "row": 1,
+          "col": 5,
+          "label": "F3-4",
+          "ring": 1
+        },
+        {
+          "x": 4.5,
+          "y": 0,
+          "row": 1,
+          "col": 6,
+          "label": "F4-3",
+          "ring": 5
+        },
+        {
+          "x": 5.5,
+          "y": 0,
+          "row": 1,
+          "col": 7,
+          "label": "F4-4",
+          "ring": 6
+        },
+        {
+          "x": 9.5,
+          "y": 0,
+          "row": 1,
+          "col": 8,
+          "label": "F5-3",
+          "ring": 10
+        },
+        {
+          "x": 10.5,
+          "y": 0,
+          "row": 1,
+          "col": 9,
+          "label": "F5-4",
+          "ring": 11
+        },
+        {
+          "x": -10.5,
+          "y": 1,
+          "row": 2,
+          "col": 0,
+          "label": "F1-5",
+          "ring": 11
+        },
+        {
+          "x": -9.5,
+          "y": 1,
+          "row": 2,
+          "col": 1,
+          "label": "F1-6",
+          "ring": 10
+        },
+        {
+          "x": -5.5,
+          "y": 1,
+          "row": 2,
+          "col": 2,
+          "label": "F2-5",
+          "ring": 6
+        },
+        {
+          "x": -4.5,
+          "y": 1,
+          "row": 2,
+          "col": 3,
+          "label": "F2-6",
+          "ring": 5
+        },
+        {
+          "x": -0.5,
+          "y": 1,
+          "row": 2,
+          "col": 4,
+          "label": "F3-5",
+          "ring": 1
+        },
+        {
+          "x": 0.5,
+          "y": 1,
+          "row": 2,
+          "col": 5,
+          "label": "F3-6",
+          "ring": 1
+        },
+        {
+          "x": 4.5,
+          "y": 1,
+          "row": 2,
+          "col": 6,
+          "label": "F4-5",
+          "ring": 5
+        },
+        {
+          "x": 5.5,
+          "y": 1,
+          "row": 2,
+          "col": 7,
+          "label": "F4-6",
+          "ring": 6
+        },
+        {
+          "x": 9.5,
+          "y": 1,
+          "row": 2,
+          "col": 8,
+          "label": "F5-5",
+          "ring": 10
+        },
+        {
+          "x": 10.5,
+          "y": 1,
+          "row": 2,
+          "col": 9,
+          "label": "F5-6",
+          "ring": 11
+        }
+      ],
+      "perimeter": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        19,
+        29,
+        28,
+        27,
+        26,
+        25,
+        24,
+        23,
+        22,
+        21,
+        20,
+        10
+      ]
+    },
+    "mode": "simple",
+    "activeLightMap": null
+  }
+}

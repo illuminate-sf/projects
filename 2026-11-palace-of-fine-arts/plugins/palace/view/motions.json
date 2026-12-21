@@ -1,0 +1,87 @@
+[
+  {
+    "key": "solid",
+    "name": "Solid",
+    "hint": "Colour only"
+  },
+  {
+    "key": "shimmer",
+    "name": "Shimmer",
+    "hint": "A soft ripple runs along the line; everything stays on"
+  },
+  {
+    "key": "breathe",
+    "name": "Breathe",
+    "hint": "The whole rig dips and swells"
+  },
+  {
+    "key": "duoBreathe",
+    "name": "Duo Breathe",
+    "hint": "Cannons and projectors breathe in opposite phase"
+  },
+  {
+    "key": "trade",
+    "name": "Trade",
+    "hint": "Cannons on, then projectors on"
+  },
+  {
+    "key": "pairs",
+    "name": "Pairs",
+    "hint": "Every other cannon-and-projector pair alternates"
+  },
+  {
+    "key": "sweep",
+    "name": "Sweep",
+    "hint": "A bright head runs left to right"
+  },
+  {
+    "key": "counter",
+    "name": "Counter",
+    "hint": "Cannon head runs right, projector head runs left"
+  },
+  {
+    "key": "bounce",
+    "name": "Bounce",
+    "hint": "A band swings end to end"
+  },
+  {
+    "key": "bloom",
+    "name": "Bloom",
+    "hint": "Light opens from the middle out"
+  },
+  {
+    "key": "gather",
+    "name": "Gather",
+    "hint": "Light arrives from both ends and meets in the middle"
+  },
+  {
+    "key": "beacon",
+    "name": "Beacon",
+    "hint": "The middle pulses and a wave follows it outward"
+  },
+  {
+    "key": "bands",
+    "name": "Bands",
+    "hint": "Three bright bands travel along the line"
+  },
+  {
+    "key": "curtain",
+    "name": "Curtain",
+    "hint": "Closes from the ends to the middle, then reopens"
+  },
+  {
+    "key": "zipper",
+    "name": "Zipper",
+    "hint": "Fixtures go out one by one along the zigzag, then return"
+  },
+  {
+    "key": "rainfall",
+    "name": "Rainfall",
+    "hint": "Fixtures drop out in scattered order, then return"
+  },
+  {
+    "key": "twinkle",
+    "name": "Twinkle",
+    "hint": "Each fixture twinkles on its own"
+  }
+]

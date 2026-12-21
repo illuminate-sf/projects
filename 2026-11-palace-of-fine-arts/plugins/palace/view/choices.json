@@ -1,0 +1,94 @@
+{
+  "flows": [
+    {
+      "key": "scroll",
+      "name": "Scroll",
+      "hint": "Gradient laid left to right, travelling right"
+    },
+    {
+      "key": "mirror",
+      "name": "Mirror",
+      "hint": "Symmetric about the middle, travelling out to both ends"
+    },
+    {
+      "key": "counter",
+      "name": "Counter",
+      "hint": "Cannons scroll one way, projectors the other"
+    },
+    {
+      "key": "weave",
+      "name": "Weave",
+      "hint": "Neighbouring cannon and projector always contrast"
+    },
+    {
+      "key": "duo",
+      "name": "Duo",
+      "hint": "All cannons one colour, all projectors the other"
+    },
+    {
+      "key": "tide",
+      "name": "Tide",
+      "hint": "The whole rig nearly one colour, drifting"
+    },
+    {
+      "key": "pendulum",
+      "name": "Pendulum",
+      "hint": "The gradient rocks left and right"
+    },
+    {
+      "key": "still",
+      "name": "Still",
+      "hint": "The gradient held as a picture"
+    }
+  ],
+  "spans": [
+    {
+      "key": 0.25,
+      "name": "¼"
+    },
+    {
+      "key": 0.5,
+      "name": "½"
+    },
+    {
+      "key": 1,
+      "name": "1"
+    },
+    {
+      "key": 2,
+      "name": "2"
+    }
+  ],
+  "spins": [
+    {
+      "key": 0,
+      "name": "Still"
+    },
+    {
+      "key": 0.5,
+      "name": "Slow"
+    },
+    {
+      "key": 1,
+      "name": "Medium"
+    },
+    {
+      "key": 2,
+      "name": "Fast"
+    }
+  ],
+  "targets": [
+    {
+      "key": "both",
+      "name": "Both"
+    },
+    {
+      "key": "cannon",
+      "name": "Cannons"
+    },
+    {
+      "key": "projector",
+      "name": "Projectors"
+    }
+  ]
+}

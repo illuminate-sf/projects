@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Five Frames</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="model.js" defer></script>
+  <script src="shared.js" defer></script>
+  <script src="controller.js" defer></script>
+</head>
+<body>
+  <p id="status" role="status">Loading Five Frames…</p>
+  <p id="error" role="alert" hidden></p>
+  <div id="app" hidden>
+    <div class="transport">
+      <label class="level"><span>Level</span><input id="level" type="range" min="0" max="100" step="1"><output id="level-value"></output></label>
+      <button id="stop" type="button">Stop</button>
+    </div>
+    <section class="card featured-anims" id="featured-anims">
+      <h2>Colour in motion</h2>
+      <div class="tiles" id="featured-tiles"></div>
+    </section>
+    <section class="card">
+      <h2>Gradients</h2>
+      <div class="swatches" id="gradients"></div>
+      <h2 class="sub">Colours</h2>
+      <div class="chips" id="colors"></div>
+      <h2 class="sub">Colour layout</h2>
+      <div class="pills" id="layout"></div>
+      <p class="hint" id="painted" hidden>Cannons painted in Frames Paint keep their colours. <button id="clear-paint" type="button">Clear paint</button></p>
+    </section>
+    <details class="card" id="advanced">
+      <summary>Advanced</summary>
+      <h2 class="sub" id="more-animations">More animations</h2>
+      <div id="gallery" role="group" aria-labelledby="more-animations"></div>
+      <div class="field"><span>Run across</span><div class="segmented" id="axis">
+        <button type="button" data-value="frames">Frames</button><button type="button" data-value="tiers">Positions</button></div></div>
+      <div class="field"><span>Direction</span><div class="segmented" id="reverse">
+        <button type="button" data-value="false">F1 → F5</button><button type="button" data-value="true">F5 → F1</button></div></div>
+      <div class="field"><span>Colour speed</span><div class="segmented" id="spin"></div></div>
+      <label class="field"><span>Tempo</span><input id="tempo" type="range" min="30" max="240" step="1"><output id="tempo-value"></output></label>
+      <label class="field"><span>Lowest glow</span><input id="glow" type="range" min="0" max="80" step="5"><output id="glow-value"></output></label>
+      <label class="field"><span>Trail</span><input id="trail" type="range" min="0" max="1" step="0.05"><output id="trail-value"></output></label>
+      <label class="field"><span>Program hold</span><input id="hold" type="range" min="4" max="64" step="1"><output id="hold-value"></output></label>
+      <p class="hint">Positions light one cannon in every frame at once, stepping along the six. Colour speed sets how fast Flow, Drift, Swirl and Tide move. The header Speed control scales everything. Lowest glow is where every lit cannon starts, so fades stay visible on the lasers before they go dark.</p>
+    </details>
+  </div>
+</body>
+</html>

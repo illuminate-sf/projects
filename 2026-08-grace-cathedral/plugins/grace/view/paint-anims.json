@@ -1,0 +1,102 @@
+[
+  {
+    "key": "still",
+    "name": "Solid",
+    "hint": "Every pane fully on: colour only, no brightness motion"
+  },
+  {
+    "key": "collapse",
+    "name": "Collapse",
+    "hint": "Outer ring fades, then middle; centre stays; they return in reverse"
+  },
+  {
+    "key": "collapsePanes",
+    "name": "Collapse Panes",
+    "hint": "Same, but each ring goes and returns one pane at a time"
+  },
+  {
+    "key": "unwind",
+    "name": "Unwind",
+    "hint": "One pane at a time from outer ring in, then back out; centre stays on"
+  },
+  {
+    "key": "droplet",
+    "name": "Droplet",
+    "hint": "Rings light in turn as a ripple leaves the centre, which stays on"
+  },
+  {
+    "key": "sink",
+    "name": "Sink",
+    "hint": "Rings light in turn as a ripple sinks to the centre, which stays on"
+  },
+  {
+    "key": "beacon",
+    "name": "Beacon",
+    "hint": "Centre pulses; a wave of light follows it out"
+  },
+  {
+    "key": "swap",
+    "name": "Swap",
+    "hint": "Outer and middle rings take turns"
+  },
+  {
+    "key": "chase",
+    "name": "Chase",
+    "hint": "A soft head of light runs around each ring"
+  },
+  {
+    "key": "counter",
+    "name": "Counter",
+    "hint": "Chases run opposite ways on the two rings"
+  },
+  {
+    "key": "comet",
+    "name": "Comet",
+    "hint": "Bright head with a tail that falls to dark behind it"
+  },
+  {
+    "key": "spokes",
+    "name": "Spokes",
+    "hint": "Three slow spokes turn across both rings"
+  },
+  {
+    "key": "sweep",
+    "name": "Sweep",
+    "hint": "Half the window lit, the dividing line turning"
+  },
+  {
+    "key": "pendulum",
+    "name": "Pendulum",
+    "hint": "A band of light swings side to side like a bell"
+  },
+  {
+    "key": "vortex",
+    "name": "Vortex",
+    "hint": "Rings turn opposite ways with the centre breathing"
+  },
+  {
+    "key": "rainfall",
+    "name": "Rainfall",
+    "hint": "Panes fall dark one by one, then refill"
+  },
+  {
+    "key": "halo",
+    "name": "Halo",
+    "hint": "Only one ring lit at a time, handed inward and out again"
+  },
+  {
+    "key": "breathe",
+    "name": "Breathe",
+    "hint": "The whole window dips deep and swells back, mostly bright"
+  },
+  {
+    "key": "ringBreathe",
+    "name": "Ring Breathe",
+    "hint": "Each ring breathes in its own time"
+  },
+  {
+    "key": "twinkle",
+    "name": "Twinkle",
+    "hint": "Each pane dips and recovers on its own"
+  }
+]

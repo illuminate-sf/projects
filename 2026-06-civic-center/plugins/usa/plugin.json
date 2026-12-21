@@ -1,0 +1,8 @@
+{
+  "id": "usa",
+  "name": "USA 250",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "pattern": "pattern.js",
+  "tabs": ["tab.json"]
+}

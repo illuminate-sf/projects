@@ -1,0 +1,42 @@
+[
+  {
+    "key": "wheel",
+    "name": "Wheel",
+    "hint": "Gradient wrapped round the window, turning"
+  },
+  {
+    "key": "counter",
+    "name": "Counter",
+    "hint": "Outer ring turns one way, inside the other"
+  },
+  {
+    "key": "sweep",
+    "name": "Sweep",
+    "hint": "A band of gradient rotating across"
+  },
+  {
+    "key": "spiral",
+    "name": "Spiral",
+    "hint": "Gradient winding toward the centre"
+  },
+  {
+    "key": "rings",
+    "name": "Rings",
+    "hint": "A colour per ring, cycling inward"
+  },
+  {
+    "key": "tide",
+    "name": "Tide",
+    "hint": "The whole window drifts through the loop together"
+  },
+  {
+    "key": "pendulum",
+    "name": "Pendulum",
+    "hint": "The wheel swings instead of turning"
+  },
+  {
+    "key": "still",
+    "name": "Still",
+    "hint": "The gradient laid round the window, not moving"
+  }
+]
