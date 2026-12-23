@@ -17,6 +17,12 @@ tab or set the `ADSB_LOL_API_KEY` environment variable before launching Desktop.
 Restart the brain after changing credentials. Keep the key out of project
 files and git.
 
+The feed polls every 45 seconds: 80 requests per hour, or about 960 in 12 hours.
+The [free ad hoc quota](https://www.adsb.lol/docs/open-data/api/) is 1,000 requests
+per day, so that budget assumes each laptop has its own unused quota. If sites
+share a key, the four laptops use about 3,840 requests in 12 hours; use a plan
+that covers the combined traffic and is authorized for the show.
+
 Each project uses its [verified site coordinates](SITE-COORDINATES.md) for
 warning-only aircraft monitoring. Confirm the feed is reporting on site.
 Warnings do not establish that airspace is clear or replace site safety procedures.

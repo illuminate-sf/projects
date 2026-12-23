@@ -32,6 +32,9 @@
       },
       "radiusNm": 2,
       "warningRadiusNm": 3,
+      "pollIntervalMs": 45000,
+      "maxSnapshotAgeMs": 135000,
+      "maxPositionAgeMs": 67500,
       "providers": [
         { "id": "adsb-lol" }
       ]
