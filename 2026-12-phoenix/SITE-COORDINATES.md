@@ -2,14 +2,17 @@
 
 _Last updated: 2026-12-22 (5:42 PM PST) from Tim Anderson's iMessages & printed location sheet._
 
-**Notes only** — `.wavegrid` configs (`phoenix.wavegrid`, `phoenix-remote.wavegrid`) have not been edited yet; both still carry the downtown Phoenix placeholder (`33.4484, -112.074`) in `config.aircraftLockout.site`.
+The four [per-site projects](README.md) use the verified coordinates below.
+The historical templates (`phoenix.wavegrid`, `phoenix-remote.wavegrid`) still
+carry the downtown Phoenix placeholder (`33.4484, -112.074`) and are not site configs.
 
 ## Architecture (from Tim Anderson, 2026-12-22)
 
 - **4 separate physical casino locations** across the Gila River / South Phoenix metro area (~30-minute drive apart).
 - **1 Windows laser-control laptop at each location**, each driving **4 laser space cannons** (`1×4` / 4-laser cluster per site = **16 lasers total** across the 4 locations).
 - **Tonight's first site (Dec 22, 2026):** **Santan Mountain Casino** (**Laptop #1**). Tim's printed location sheet has handwritten numbers (`21`, `22`, `23`, `27`) next to the four casinos, with Santan Mountain highlighted and marked `22`.
-- **Open config decision for coding agent:** Each `.wavegrid` currently holds a single `config.aircraftLockout.site`. Since each casino is ~30 minutes apart and has its own laptop + 4-laser cluster, each location will need its own `aircraftLockout.site` coordinates (e.g., per-site `.wavegrid` files or a multi-site config, depending on whether the four sites run independently or coordinate through a central server).
+- **Per-site configuration:** Each laptop runs its own local brain and receiver,
+  with that site's coordinates in `config.aircraftLockout.site`. There is no central server.
 
 ## All 4 Gila River Casino Locations
 
