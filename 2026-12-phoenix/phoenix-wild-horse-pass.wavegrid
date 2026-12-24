@@ -27,8 +27,8 @@
       "autoOn": false,
       "liveAutomation": false,
       "site": {
-        "lat": 33.2816603,
-        "lon": -111.9730555
+        "lat": 33.2806028,
+        "lon": -111.9740917
       },
       "radiusNm": 2,
       "warningRadiusNm": 3,
