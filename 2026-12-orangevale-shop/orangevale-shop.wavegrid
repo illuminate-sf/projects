@@ -1,0 +1,44 @@
+{
+  "wavegrid": "project",
+  "version": 1,
+  "name": "2026-12-orangevale-shop",
+  "description": "Orangevale shop test — single-color 1×4 installation with brain, receiver, and BEYOND on one laptop.",
+  "config": {
+    "layout": {
+      "kind": "grid",
+      "rows": 1,
+      "cols": 4
+    },
+    "mode": "simple",
+    "server": {
+      "host": "127.0.0.1",
+      "port": 3000
+    },
+    "osc": {
+      "beyond": {
+        "host": "127.0.0.1",
+        "port": 8000,
+        "gridOrder": "row"
+      }
+    },
+    "aircraftLockout": {
+      "enabled": true,
+      "autoOff": false,
+      "autoOn": false,
+      "liveAutomation": false,
+      "site": {
+        "lat": 38.6982980,
+        "lon": -121.2155246
+      },
+      "radiusNm": 2,
+      "warningRadiusNm": 3,
+      "pollIntervalMs": 45000,
+      "maxSnapshotAgeMs": 135000,
+      "maxPositionAgeMs": 67500,
+      "providers": [
+        { "id": "adsb-lol" }
+      ]
+    },
+    "activeLightMap": null
+  }
+}
