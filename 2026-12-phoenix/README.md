@@ -24,7 +24,9 @@ share a key, the four laptops use about 3,840 requests in 12 hours; use a plan
 that covers the combined traffic and is authorized for the show.
 
 Each project uses its [verified site coordinates](SITE-COORDINATES.md) for
-warning-only aircraft monitoring. Confirm the feed is reporting on site.
+aircraft monitoring, set to blank output automatically when an aircraft is
+reported within 1 mile (0.869 NM) of the laser, with a warning zone out to
+1.5 miles (1.303 NM). Confirm the feed is reporting on site.
 Warnings do not establish that airspace is clear or replace site safety procedures.
 
 The original `phoenix.wavegrid` and `phoenix-remote.wavegrid` are historical

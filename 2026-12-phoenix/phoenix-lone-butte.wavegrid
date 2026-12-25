@@ -23,15 +23,15 @@
     },
     "aircraftLockout": {
       "enabled": true,
-      "autoOff": false,
+      "autoOff": true,
       "autoOn": false,
-      "liveAutomation": false,
+      "liveAutomation": true,
       "site": {
         "lat": 33.2893528,
         "lon": -111.9427389
       },
-      "radiusNm": 2,
-      "warningRadiusNm": 3,
+      "radiusNm": 0.869,
+      "warningRadiusNm": 1.303,
       "pollIntervalMs": 45000,
       "maxSnapshotAgeMs": 135000,
       "maxPositionAgeMs": 67500,
