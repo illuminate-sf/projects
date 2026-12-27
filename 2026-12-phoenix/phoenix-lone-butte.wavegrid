@@ -2,12 +2,12 @@
   "wavegrid": "project",
   "version": 1,
   "name": "2026-12-phoenix-lone-butte",
-  "description": "Phoenix Christmas at Lone Butte — single-color 1×4 installation with brain, receiver, and BEYOND on one laptop.",
+  "description": "Phoenix Christmas at Lone Butte — single-color, single-laser (1×1) installation with brain, receiver, and BEYOND on one laptop.",
   "config": {
     "layout": {
       "kind": "grid",
       "rows": 1,
-      "cols": 4
+      "cols": 1
     },
     "mode": "simple",
     "server": {
@@ -24,7 +24,8 @@
     "aircraftLockout": {
       "enabled": true,
       "autoOff": true,
-      "autoOn": false,
+      "autoOn": true,
+      "acknowledgementRequired": false,
       "liveAutomation": true,
       "site": {
         "lat": 33.2893528,

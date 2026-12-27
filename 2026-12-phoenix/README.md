@@ -2,7 +2,7 @@
 
 Open only the file for your site in WaveGrid Desktop on that site's Windows
 laptop. Each project runs its own brain and receiver in simple mode and sends
-OSC to BEYOND on the same laptop. Each site has a single-color 1×4 rig and runs
+OSC to BEYOND on the same laptop. Each site has a single-color, single-laser (1×1) rig and runs
 independently; there is no central server.
 
 | Site | WaveGrid project |
