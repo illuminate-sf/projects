@@ -7,10 +7,10 @@ Lone Butte, and Vee Quiva use the values Nu-Salt supplied on Dec 24, 2026.
 The historical templates (`phoenix.wavegrid`, `phoenix-remote.wavegrid`) still
 carry the downtown Phoenix placeholder (`33.4484, -112.074`) and are not site configs.
 
-## Architecture (from Tim Anderson, 2026-12-22)
+## Architecture (from Tim Anderson, 2026-12-22; laser count corrected 2026-12-26)
 
 - **4 separate physical casino locations** across the Gila River / South Phoenix metro area (~30-minute drive apart).
-- **1 Windows laser-control laptop at each location**, each driving **4 laser space cannons** (`1×4` / 4-laser cluster per site = **16 lasers total** across the 4 locations).
+- **1 Windows laser-control laptop at each location**, each driving **1 laser** (`1×1` / 1 laser per site = **4 lasers total** across the 4 locations).
 - **Tonight's first site (Dec 22, 2026):** **Santan Mountain Casino** (**Laptop #1**). Tim's printed location sheet has handwritten numbers (`21`, `22`, `23`, `27`) next to the four casinos, with Santan Mountain highlighted and marked `22`.
 - **Per-site configuration:** Each laptop runs its own local brain and receiver,
   with that site's coordinates in `config.aircraftLockout.site`. There is no central server.
@@ -20,9 +20,9 @@ carry the downtown Phoenix placeholder (`33.4484, -112.074`) and are not site co
 | Site | Printed Sheet Note | Address | Latitude | Longitude | Laptop / Notes |
 |---|---|---|---|---|---|
 | **Gila River Resort & Casino Santan Mountain** | Highlighted, handwritten `22` | 7101 S Gilbert Rd, Chandler / Coolidge, AZ 85249 | `33.2019852` | `-111.7865731` | **Laptop #1** (tonight's site). Tim also sent Flightradar24 photos at `33.20, -111.79` (zoom 16 & 17) and a Google Maps pin for `Chandler, AZ 85249`. |
-| **Gila River Resort & Casino Wild Horse Pass** | Handwritten `21` | 5040 Wild Horse Pass Blvd, Chandler, AZ 85226 | `33.2806028` | `-111.9740917` | 4-laser cluster on site. |
-| **Gila River Resort & Casino Lone Butte** | Handwritten `23` | 1077 S Kyrene Rd, Chandler, AZ 85226 | `33.2893528` | `-111.9427389` | 4-laser cluster on site. |
-| **Gila River Resort & Casino Vee Quiva** | Handwritten `27` | 15091 S Komatke Ln, Laveen, AZ 85339 | `33.3098139` | `-112.1572972` | 4-laser cluster on site. |
+| **Gila River Resort & Casino Wild Horse Pass** | Handwritten `21` | 5040 Wild Horse Pass Blvd, Chandler, AZ 85226 | `33.2806028` | `-111.9740917` | 1 laser on site. |
+| **Gila River Resort & Casino Lone Butte** | Handwritten `23` | 1077 S Kyrene Rd, Chandler, AZ 85226 | `33.2893528` | `-111.9427389` | 1 laser on site. |
+| **Gila River Resort & Casino Vee Quiva** | Handwritten `27` | 15091 S Komatke Ln, Laveen, AZ 85339 | `33.3098139` | `-112.1572972` | 1 laser on site. |
 
 ## Verification Sources
 
